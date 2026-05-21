@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ArtisanCarve - Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#0b2016",
+                        "tertiary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface": "#121815",
+                        "surface-container-high": "#1b2520",
+                        "on-background": "#f1f3f1",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#a5d0b9",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "on-tertiary-fixed": "#2c1600",
+                        "surface-container-lowest": "#0a0e0c",
+                        "surface-container-low": "#151e1a",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#c1c8c2",
+                        "on-secondary-fixed": "#3d0600",
+                        "tertiary-fixed-dim": "#f0bd8b",
+                        "outline-variant": "#414844",
+                        "secondary-fixed": "#ffdad2",
+                        "primary-fixed": "#c1ecd4",
+                        "on-secondary-fixed-variant": "#8b1a01",
+                        "on-primary-container": "#86af99",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#ffdad2",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "surface-container": "#1e2b24",
+                        "tertiary-container": "#56340e",
+                        "on-primary": "#002114",
+                        "inverse-on-surface": "#1b1c1a",
+                        "surface-variant": "#414844",
+                        "on-tertiary-container": "#cd9d6d",
+                        "outline": "#8a938c",
+                        "inverse-surface": "#eae8e4",
+                        "on-tertiary-fixed-variant": "#623f18",
+                        "surface-container-highest": "#28372f",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#93000a",
+                        "surface-dim": "#121815",
+                        "tertiary": "#3b1f00",
+                        "surface-bright": "#1a231f",
+                        "secondary-container": "#ff6d4d",
+                        "on-primary-fixed": "#002114",
+                        "background": "#0c120f",
+                        "secondary": "#ff6d4d",
+                        "primary": "#a5d0b9",
+                        "on-surface": "#e1e3e0",
+                        "inverse-primary": "#012d1d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "max-width": "1440px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Epilogue"],
+                        "label-caps": ["Space Grotesk"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Epilogue"],
+                        "headline-lg-mobile": ["Epilogue"],
+                        "headline-lg": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .glass-panel {
+            background: rgba(21, 30, 26, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(165, 208, 185, 0.1);
+        }
+        .glass-panel:hover {
+            border-color: rgba(165, 208, 185, 0.25);
+        }
+        .emerald-glow {
+            box-shadow: 0 0 20px -5px rgba(165, 208, 185, 0.15);
+        }
+        /* Custom scrollbar for premium theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0c120f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e2b24;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a5d0b9;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden min-h-screen pb-16">
+
+<!-- 🔐 Admin Login Gate -->
+<div id="adminLoginGate" style="position:fixed; inset:0; z-index:9999; background:linear-gradient(135deg,#012d1d 0%,#0a2518 50%,#1b1c1a 100%); display:flex; align-items:center; justify-content:center; padding:24px;">
+    <div style="position:absolute; inset:0; background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(255,255,255,0.015) 20px,rgba(255,255,255,0.015) 40px);">​</div>
+    <div style="position:absolute; top:-80px; left:50%; transform:translateX(-50%); width:350px; height:350px; background:rgba(173,50,23,0.15); border-radius:50%; filter:blur(80px); pointer-events:none;"></div>
+    <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); border-radius:24px; max-width:400px; width:100%; padding:44px 36px; text-align:center; position:relative; backdrop-filter:blur(12px); box-shadow:0 30px 80px rgba(0,0,0,0.5);">
+        <div style="width:64px; height:64px; background:linear-gradient(135deg,#012d1d,#1b4332); border:2px solid rgba(173,50,23,0.5); border-radius:18px; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-size:28px;">&#x1F512;</div>
+        <h1 style="color:#ffffff; font-family:'Epilogue',sans-serif; font-size:26px; font-weight:800; margin:0 0 6px; letter-spacing:-0.02em;">Admin Portal</h1>
+        <p style="color:rgba(255,255,255,0.5); font-family:'Plus Jakarta Sans',sans-serif; font-size:13px; margin:0 0 28px; line-height:1.5;">Restricted access. Only authorised <strong style="color:rgba(255,218,210,0.8);">@gmail.com</strong> accounts with <strong style="color:rgba(255,218,210,0.8);">food</strong> in the address may proceed.</p>
+        <div style="text-align:left; margin-bottom:16px;">
+            <label style="color:rgba(255,255,255,0.6); font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; display:block; margin-bottom:8px;">Gmail Address</label>
+            <div style="position:relative;">
+                <span style="position:absolute; left:14px; top:50%; transform:translateY(-50%); color:rgba(255,255,255,0.35); font-family:'Material Symbols Outlined'; font-size:18px;">mail</span>
+                <input id="adminEmailInput" type="email" placeholder="yourfoodname@gmail.com" autocomplete="email" style="width:100%; background:rgba(255,255,255,0.06); border:1.5px solid rgba(255,255,255,0.12); border-radius:10px; padding:13px 14px 13px 42px; color:#ffffff; font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; outline:none; box-sizing:border-box; transition:border-color 0.2s;" onfocus="this.style.borderColor='rgba(173,50,23,0.7)'" onblur="this.style.borderColor='rgba(255,255,255,0.12)'" onkeydown="if(event.key==='Enter') attemptAdminLogin()"/>
+            </div>
+        </div>
+        <div id="adminLoginError" style="display:none; background:rgba(186,26,26,0.15); border:1px solid rgba(186,26,26,0.4); border-radius:8px; padding:10px 14px; margin-bottom:16px; color:#ffb4ab; font-family:'Plus Jakarta Sans',sans-serif; font-size:12px; text-align:left;"></div>
+        <button onclick="attemptAdminLogin()" style="width:100%; background:linear-gradient(135deg,#ad3217,#c94020); color:#fff; font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:14px 24px; border-radius:10px; border:none; cursor:pointer; box-shadow:0 4px 20px rgba(173,50,23,0.4); transition:opacity 0.2s; margin-bottom:16px;" onmouseover="this.style.opacity='0.9'" onmouseout="this.style.opacity='1'">
+            &#x1F511;&nbsp; Verify &amp; Enter Dashboard
+        </button>
+        <p style="color:rgba(255,255,255,0.25); font-family:'Plus Jakarta Sans',sans-serif; font-size:11px;">Only <code style="color:rgba(255,218,210,0.6); background:rgba(255,255,255,0.05); padding:1px 5px; border-radius:4px;">food</code> Gmail accounts are permitted.</p>
+    </div>
+</div>
+
+    <!-- Top Nav Bar -->
+    <header class="bg-surface-container-low/90 backdrop-blur-md border-b border-outline-variant/20 sticky top-0 z-50">
+        <nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-max-width mx-auto">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl font-bold">dashboard</span>
+                <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary tracking-tight hover:opacity-90 font-label-caps text-label-caps">ArtisanCarve Admin</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors flex items-center gap-1" href="index.html">
+                    <span class="material-symbols-outlined text-sm">arrow_back</span> Back to Site
+                </a>
+                <a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors flex items-center gap-1" href="register.html">
+                    <span class="material-symbols-outlined text-sm">local_activity</span> Register Spot
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-max-width mx-auto px-margin-desktop mt-10 space-y-8">
+        <!-- Dashboard Header & Actions -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <h1 class="font-display-lg text-[36px] font-bold text-primary">Live Bookings &amp; Pre-Orders</h1>
+                <p class="text-on-surface-variant text-sm mt-1">Real-time database sync for ArtisanCarve @ Vignan Hills, Bhoodan Pochampally</p>
+            </div>
+            <div class="flex gap-3">
+                <button onclick="exportToCSV()" class="bg-surface-container hover:bg-surface-container-high border border-outline-variant/30 text-primary px-5 py-3 rounded-xl font-label-caps text-[11px] tracking-wider font-bold transition-all active:scale-95 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">download</span> EXPORT TO CSV
+                </button>
+                <button onclick="clearDatabase()" class="bg-error-container hover:bg-red-950 border border-error/20 text-red-200 px-5 py-3 rounded-xl font-label-caps text-[11px] tracking-wider font-bold transition-all active:scale-95 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">delete_forever</span> RESET DB
+                </button>
+            </div>
+        </div>
+
+        <!-- Metric Stat Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Metric 1: Total Bookings -->
+            <div class="glass-panel p-6 rounded-2xl flex items-center gap-5 emerald-glow">
+                <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0 border border-primary/20">
+                    <span class="material-symbols-outlined text-3xl">groups</span>
+                </div>
+                <div>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-wider">Total Bookings</p>
+                    <h3 class="font-headline-lg text-[28px] font-bold text-primary mt-1" id="statBookings">0</h3>
+                </div>
+            </div>
+
+            <!-- Metric 2: Total Revenue -->
+            <div class="glass-panel p-6 rounded-2xl flex items-center gap-5 emerald-glow">
+                <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary shrink-0 border border-secondary/20">
+                    <span class="material-symbols-outlined text-3xl">payments</span>
+                </div>
+                <div>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-wider">Total Revenue</p>
+                    <h3 class="font-headline-lg text-[28px] font-bold text-secondary mt-1" id="statRevenue">$0.00</h3>
+                </div>
+            </div>
+
+            <!-- Metric 3: Total Food Items -->
+            <div class="glass-panel p-6 rounded-2xl flex items-center gap-5 emerald-glow">
+                <div class="w-14 h-14 bg-tertiary-container/30 rounded-xl flex items-center justify-center text-tertiary-fixed-dim shrink-0 border border-tertiary-container/40">
+                    <span class="material-symbols-outlined text-3xl">restaurant_menu</span>
+                </div>
+                <div>
+                    <p class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-wider">Food Items Ordered</p>
+                    <h3 class="font-headline-lg text-[28px] font-bold text-tertiary-fixed-dim mt-1" id="statItems">0</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filter & Search Panel -->
+        <div class="glass-panel p-6 rounded-2xl flex flex-col md:flex-row gap-4 items-center justify-between">
+            <div class="relative w-full md:max-w-md">
+                <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+                <input type="text" id="searchBar" oninput="renderTable()" placeholder="Search bookings by Name, Roll No, or Order ID..." class="w-full pl-10 pr-4 py-3 bg-surface border border-outline-variant/30 rounded-xl focus:border-primary focus:ring-0 text-sm text-on-surface placeholder:text-on-surface-variant/40 transition-all"/>
+            </div>
+            
+            <div class="flex gap-4 w-full md:w-auto shrink-0">
+                <div class="flex items-center gap-2 w-full">
+                    <label for="statusFilter" class="font-label-caps text-[10px] tracking-wider text-on-surface-variant shrink-0 uppercase">Status:</label>
+                    <select id="statusFilter" onchange="renderTable()" class="w-full md:w-44 py-3 bg-surface border border-outline-variant/30 rounded-xl text-xs text-on-surface focus:border-primary focus:ring-0 transition-all">
+                        <option value="ALL">All Statuses</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Confirmed">Confirmed</option>
+                        <option value="Served">Served</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Data Table Container -->
+        <div class="glass-panel rounded-2xl overflow-hidden shadow-2xl">
+            <div class="overflow-x-auto w-full">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-surface-container-high/60 border-b border-outline-variant/20 font-label-caps text-[10px] tracking-widest text-primary">
+                            <th class="py-4 px-6">Order ID</th>
+                            <th class="py-4 px-6">Student Info</th>
+                            <th class="py-4 px-6">Seat</th>
+                            <th class="py-4 px-6">Pre-ordered Items</th>
+                            <th class="py-4 px-6">Total Due</th>
+                            <th class="py-4 px-6">Status</th>
+                            <th class="py-4 px-6 text-center">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookingsTableBody" class="divide-y divide-outline-variant/10 text-xs">
+                        <!-- Filled Dynamically -->
+                    </tbody>
+                </table>
+            </div>
+            <!-- Empty state -->
+            <div id="emptyState" class="hidden p-12 text-center text-on-surface-variant/50 flex flex-col items-center gap-2">
+                <span class="material-symbols-outlined text-4xl">folder_off</span>
+                <p class="font-semibold text-sm">No bookings found match the search criteria.</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Mock Booking Initial Database Setup
+        const defaultBookings = [
+            {
+                orderId: "AC-482910",
+                name: "Sai Kiran Reddy",
+                email: "saikiran@vignan.ac.in",
+                whatsapp: "7416496137",
+                seat: "S-14",
+                items: { barbeques_100: 2, chapathi: 2, cocktails: 2 },
+                total: 338.00,
+                date: "2026-05-21T10:15:00Z",
+                status: "Served"
+            },
+            {
+                orderId: "AC-195820",
+                name: "Ananya Sharma",
+                email: "ananya.s@vignan.ac.in",
+                whatsapp: "7416496137",
+                seat: "S-52",
+                items: { paneer_200: 1, french_fries_100: 1, cocktails: 1 },
+                total: 338.00,
+                date: "2026-05-21T11:42:00Z",
+                status: "Confirmed"
+            },
+            {
+                orderId: "AC-932847",
+                name: "M. Goutham Chowdary",
+                email: "goutham.m@vignan.ac.in",
+                whatsapp: "7416496137",
+                seat: "General Admission",
+                items: { cocktails: 2 },
+                total: 160.00,
+                date: "2026-05-21T14:30:00Z",
+                status: "Pending"
+            }
+        ];
+
+        const itemNames = {
+            cocktails: "Cocktails",
+            barbeques_100: "Barbeques (100g)",
+            barbeques_200: "Barbeques (200g)",
+            chicken_fry_100: "Chicken Fry (100g)",
+            chicken_fry_200: "Chicken Fry (200g)",
+            chapathi: "Chapathi",
+            paneer_100: "Paneer Special (100g)",
+            paneer_200: "Paneer Special (200g)",
+            french_fries_100: "French Fries (100g)",
+            french_fries_200: "French Fries (200g)",
+            // Legacy fallbacks
+            mock_tail: "Cocktails",
+            mock_thali: "Mock Tail",
+            barbeques: "Barbeques",
+            chicken_fry: "Chicken Fry",
+            paneer: "Paneer Special",
+            french_fries: "French Fries",
+            chapathi_100: "Chapathi (100g)",
+            chapathi_200: "Chapathi (200g)",
+            cocktails_100: "Cocktails (100g)",
+            cocktails_200: "Cocktails (200g)",
+            // Artisanal Combos
+            combo_feast: "Artisan Feast Combo",
+            combo_delight: "Veg Delight Combo",
+            combo_mega: "Mega Party Combo"
+        };
+
+        // Safe Database Access Helpers
+        function getBookings() {
+            try {
+                const stored = localStorage.getItem('bookings');
+                const parsed = stored ? JSON.parse(stored) : [];
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                console.error("Error reading bookings from localStorage:", e);
+                return [];
+            }
+        }
+
+        function saveBookings(bookingsArray) {
+            try {
+                localStorage.setItem('bookings', JSON.stringify(Array.isArray(bookingsArray) ? bookingsArray : []));
+            } catch (e) {
+                console.error("Error saving bookings to localStorage:", e);
+            }
+        }
+
+        // Initialize Database from Local Storage or Mock Data
+        function initDatabase() {
+            try {
+                const stored = localStorage.getItem('bookings');
+                let valid = false;
+                if (stored) {
+                    try {
+                        const parsed = JSON.parse(stored);
+                        if (Array.isArray(parsed)) {
+                            valid = true;
+                        }
+                    } catch (e) {}
+                }
+                if (!valid) {
+                    saveBookings(defaultBookings);
+                }
+            } catch (e) {
+                saveBookings(defaultBookings);
+            }
+            renderStats();
+            renderTable();
+        }
+
+        // Calculate and Render Stat Cards
+        function renderStats() {
+            const bookings = getBookings();
+            
+            let totalBookings = bookings.length;
+            let totalRevenue = 0;
+            let totalItems = 0;
+
+            bookings.forEach(b => {
+                totalRevenue += (b.total || 0);
+                if (b.items) {
+                    for (const qty of Object.values(b.items)) {
+                        totalItems += (qty || 0);
+                    }
+                }
+            });
+
+            document.getElementById('statBookings').innerText = totalBookings;
+            document.getElementById('statRevenue').innerText = `₹${totalRevenue.toFixed(2)}`;
+            document.getElementById('statItems').innerText = totalItems;
+        }
+
+        // Render Bookings Table Rows
+        function renderTable() {
+            const bookings = getBookings();
+            const search = document.getElementById('searchBar').value.toLowerCase().trim();
+            const statusFilter = document.getElementById('statusFilter').value;
+            const tableBody = document.getElementById('bookingsTableBody');
+            const emptyState = document.getElementById('emptyState');
+
+            tableBody.innerHTML = '';
+
+            const filtered = bookings.filter(b => {
+                if (!b) return false;
+                // Search term match
+                const matchSearch = (b.name && b.name.toLowerCase().includes(search)) || 
+                                    (b.whatsapp && b.whatsapp.includes(search)) ||
+                                    (b.orderId && b.orderId.toLowerCase().includes(search));
+                
+                // Status match
+                const matchStatus = (statusFilter === "ALL") || (b.status === statusFilter);
+
+                return matchSearch && matchStatus;
+            });
+
+            if (filtered.length === 0) {
+                emptyState.classList.remove('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+            }
+
+            filtered.forEach(b => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-surface-container-high/30 transition-colors border-b border-outline-variant/10';
+                
+                // Generate Items string
+                let itemsList = [];
+                if (b.items) {
+                    for (const [key, qty] of Object.entries(b.items)) {
+                        if (qty > 0) {
+                            itemsList.push(`<span class="inline-block bg-surface-container px-2 py-0.5 rounded text-[10px] font-semibold text-primary-fixed border border-outline-variant/20 mr-1 mb-1">${itemNames[key]} x${qty}</span>`);
+                        }
+                    }
+                }
+                const itemsHtml = itemsList.length > 0 ? itemsList.join('') : '<span class="text-on-surface-variant/40 italic">Admission Only</span>';
+
+                // Status formatting
+                let statusClass = "bg-yellow-950/40 text-yellow-300 border-yellow-800/40";
+                if (b.status === "Confirmed") {
+                    statusClass = "bg-blue-950/40 text-blue-300 border-blue-800/40";
+                } else if (b.status === "Served") {
+                    statusClass = "bg-emerald-950/40 text-emerald-300 border-emerald-800/40";
+                }
+
+                // Action Buttons formatting
+                let actionBtn = "";
+                if (b.status === "Pending") {
+                    actionBtn = `
+                        <button onclick="updateStatus('${b.orderId}', 'Confirmed')" class="text-blue-400 hover:text-blue-300 hover:bg-blue-950/40 border border-blue-950/50 p-1.5 rounded transition-all mr-1" title="Confirm Seating">
+                            <span class="material-symbols-outlined text-sm flex items-center justify-center">done_all</span>
+                        </button>
+                    `;
+                } else if (b.status === "Confirmed") {
+                    actionBtn = `
+                        <button onclick="updateStatus('${b.orderId}', 'Served')" class="text-emerald-400 hover:text-emerald-300 hover:bg-emerald-950/40 border border-emerald-950/50 p-1.5 rounded transition-all mr-1" title="Serve Food Items">
+                            <span class="material-symbols-outlined text-sm flex items-center justify-center">restaurant</span>
+                        </button>
+                    `;
+                }
+
+                // WhatsApp Messaging Quick Button
+                let cleanPhone = b.whatsapp ? b.whatsapp.replace(/\D/g, '') : '';
+                if (cleanPhone.length === 10) {
+                    cleanPhone = '91' + cleanPhone;
+                }
+                const whatsappBtn = b.whatsapp ? `
+                    <a href="https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encodeURIComponent(`Hello ${b.name}, this is the ArtisanCarve team regarding your booking ${b.orderId}.`)}" target="_blank" class="text-[#25D366] hover:text-[#20ba5a] hover:bg-emerald-950/40 border border-emerald-950/50 p-1.5 rounded transition-all mr-1 flex items-center justify-center" title="Message Student on WhatsApp">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-2.32 0-4.591.899-6.241 2.523-1.655 1.626-2.557 3.791-2.537 6.096.002 1.303.3 2.582.87 3.743l-1.077 3.935 4.079-1.053c1.114.604 2.375.922 3.655.923h.005c2.321 0 4.594-.901 6.244-2.527 1.655-1.626 2.559-3.792 2.536-6.1-.001-2.311-.904-4.48-2.56-6.104-1.656-1.623-3.921-2.536-6.237-2.536zm4.726 12.77c-1.312 1.288-3.056 1.997-4.912 1.997h-.004c-1.127-.001-2.234-.282-3.21-.812l-.23-.125-2.392.616.634-2.312-.14-.222c-.588-1.002-.897-2.146-.897-3.327-.017-1.854.712-3.593 2.052-4.908 1.343-1.317 3.125-2.043 5.013-2.043h.003c1.889 0 3.673.731 5.021 2.059 1.348 1.325 2.083 3.087 2.085 4.966.002 1.874-.72 3.633-2.064 4.931zm1.265-2.88c-.066-.113-.242-.178-.507-.311-.264-.132-1.564-.764-1.805-.851-.242-.088-.418-.132-.594.133-.176.265-.682.851-.836 1.027-.154.177-.308.199-.573.067-.264-.132-1.116-.412-2.126-1.302-.787-.696-1.318-1.556-1.472-1.821-.154-.265-.016-.408.117-.541.12-.12.264-.311.396-.465.132-.154.176-.265.264-.442.088-.177.044-.332-.022-.465-.066-.133-.594-1.42-.814-1.951-.214-.518-.431-.448-.594-.456-.153-.008-.33-.009-.506-.009-.176 0-.462.066-.704.331-.242.265-.924.905-.924 2.208 0 1.303.946 2.562 1.078 2.739.132.176 1.862 2.846 4.512 3.986.63.271 1.123.433 1.506.554.633.202 1.209.174 1.664.106.507-.076 1.564-.638 1.784-1.258.22-.619.22-1.149.154-1.258z"/></svg>
+                    </a>
+                ` : "";
+
+                // Email Messaging Quick Button
+                const emailBtn = b.email ? `
+                    <a href="mailto:${b.email}?subject=${encodeURIComponent(`ArtisanCarve Booking ${b.orderId}`)}&body=${encodeURIComponent(`Hello ${b.name},\n\nThis is the ArtisanCarve team regarding your booking ${b.orderId}.`)}" class="text-blue-400 hover:text-blue-300 hover:bg-blue-950/40 border border-blue-950/50 p-1.5 rounded transition-all mr-1 flex items-center justify-center" title="Email Student">
+                        <span class="material-symbols-outlined text-sm flex items-center justify-center">mail</span>
+                    </a>
+                ` : "";
+
+                tr.innerHTML = `
+                    <td class="py-4 px-6 font-mono font-bold text-primary">${b.orderId}</td>
+                    <td class="py-4 px-6">
+                        <p class="font-bold text-on-surface text-[13px]">${b.name}</p>
+                        <p class="text-[9px] text-on-surface-variant/50 flex items-center gap-2 mt-1">
+                            <span class="opacity-60">${b.email}</span>
+                            ${b.whatsapp ? `<span class="inline-flex items-center gap-0.5 text-[#25D366] font-mono"><span class="material-symbols-outlined text-[10px]">chat</span>${b.whatsapp}</span>` : ''}
+                        </p>
+                    </td>
+                    <td class="py-4 px-6 font-mono font-semibold text-secondary-fixed-dim">${b.seat}</td>
+                    <td class="py-4 px-6 max-w-[220px]">${itemsHtml}</td>
+                    <td class="py-4 px-6 font-mono font-bold text-secondary text-[13px]">₹${(b.total || 0).toFixed(2)}</td>
+                    <td class="py-4 px-6">
+                        <span class="px-2 py-1 rounded-full text-[9px] font-label-caps font-bold tracking-wider border ${statusClass}">
+                            ${b.status.toUpperCase()}
+                        </span>
+                    </td>
+                    <td class="py-4 px-6">
+                        <div class="flex items-center justify-center">
+                            ${actionBtn}
+                            ${whatsappBtn}
+                            ${emailBtn}
+                            <button onclick="deleteBooking('${b.orderId}')" class="text-red-400 hover:text-red-300 hover:bg-red-950/40 border border-red-950/50 p-1.5 rounded transition-all" title="Remove Booking">
+                                <span class="material-symbols-outlined text-sm flex items-center justify-center">delete</span>
+                            </button>
+                        </div>
+                    </td>
+                `;
+
+                tableBody.appendChild(tr);
+            });
+        }
+
+        // Action: Update Booking Status
+        function updateStatus(orderId, newStatus) {
+            let bookings = getBookings();
+            const idx = bookings.findIndex(b => b.orderId === orderId);
+            if (idx !== -1) {
+                bookings[idx].status = newStatus;
+                saveBookings(bookings);
+                renderStats();
+                renderTable();
+            }
+        }
+
+        // Action: Delete Booking
+        function deleteBooking(orderId) {
+            if (confirm(`Are you sure you want to remove booking ${orderId}?`)) {
+                let bookings = getBookings();
+                const filtered = bookings.filter(b => b.orderId !== orderId);
+                saveBookings(filtered);
+                renderStats();
+                renderTable();
+            }
+        }
+
+        // Action: Reset Database
+        function clearDatabase() {
+            if (confirm("WARNING: This will reset the entire booking database to mock defaults. Continue?")) {
+                localStorage.removeItem('bookings');
+                initDatabase();
+            }
+        }
+
+        // Action: Export Database as CSV File
+        function exportToCSV() {
+            const bookings = getBookings();
+            if (bookings.length === 0) {
+                alert("No data available to export.");
+                return;
+            }
+
+            // Define columns
+            let csvContent = "Order ID,Guest Name,Email,WhatsApp,Seat,Pre-ordered Items,Total Price (₹),Status,Date Created\n";
+
+            bookings.forEach(b => {
+                if (!b) return;
+                // Structure items list as plain text
+                let itemsList = [];
+                if (b.items) {
+                    for (const [key, qty] of Object.entries(b.items)) {
+                        if (qty > 0) {
+                            itemsList.push(`${itemNames[key]} (x${qty})`);
+                        }
+                    }
+                }
+                const itemsText = `"${itemsList.join(' | ')}"`;
+                
+                // Clean fields for CSV safety
+                const name = `"${(b.name || '').replace(/"/g, '""')}"`;
+                const seat = `"${b.seat || ''}"`;
+                const date = `"${b.date ? new Date(b.date).toLocaleString() : ''}"`;
+
+                csvContent += `${b.orderId || ''},${name},${b.email || ''},${b.whatsapp || ''},${seat},${itemsText},${(b.total || 0).toFixed(2)},${b.status || ''},${date}\n`;
+            });
+
+            // Create and trigger download
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `ArtisanCarve_Bookings_${new Date().toISOString().slice(0,10)}.csv`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Admin Login Gate Logic
+        function attemptAdminLogin() {
+            const emailInput = document.getElementById('adminEmailInput');
+            const errorBox = document.getElementById('adminLoginError');
+            const email = emailInput.value.trim().toLowerCase();
+            errorBox.style.display = 'none';
+
+            if (!email) {
+                errorBox.textContent = '⚠️ Please enter your Gmail address.';
+                errorBox.style.display = 'block';
+                return;
+            }
+            if (!email.endsWith('@gmail.com')) {
+                errorBox.textContent = '❌ Access denied. Only @gmail.com accounts are permitted.';
+                errorBox.style.display = 'block';
+                emailInput.style.borderColor = 'rgba(186,26,26,0.7)';
+                return;
+            }
+            if (!email.includes('food')) {
+                errorBox.textContent = '❌ Access denied. Your Gmail must contain "food" to access this portal.';
+                errorBox.style.display = 'block';
+                emailInput.style.borderColor = 'rgba(186,26,26,0.7)';
+                return;
+            }
+            // Auth success
+            sessionStorage.setItem('adminAuth', email);
+            const gate = document.getElementById('adminLoginGate');
+            gate.style.opacity = '0';
+            gate.style.transition = 'opacity 0.4s ease';
+            setTimeout(() => { gate.style.display = 'none'; }, 400);
+            initDatabase();
+        }
+
+        // Initialize on load — check auth first
+        window.addEventListener('DOMContentLoaded', function() {
+            const auth = sessionStorage.getItem('adminAuth');
+            if (auth && auth.endsWith('@gmail.com') && auth.includes('food')) {
+                document.getElementById('adminLoginGate').style.display = 'none';
+                initDatabase();
+            }
+            // else: login gate stays visible, initDatabase called after login
+        });
+    </script>
+</body>
+</html>

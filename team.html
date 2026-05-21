@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArtisanCarve - Our Team</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1b4332",
+                    "tertiary-fixed": "#ffdcbd",
+                    "error": "#ba1a1a",
+                    "surface": "#fbf9f5",
+                    "surface-container-high": "#eae8e4",
+                    "on-background": "#1b1c1a",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#3f6653",
+                    "secondary-fixed-dim": "#ffb4a3",
+                    "on-tertiary-fixed": "#2c1600",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f5f3ef",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#414844",
+                    "on-secondary-fixed": "#3d0600",
+                    "tertiary-fixed-dim": "#f0bd8b",
+                    "outline-variant": "#c1c8c2",
+                    "secondary-fixed": "#ffdad2",
+                    "primary-fixed": "#c1ecd4",
+                    "on-secondary-fixed-variant": "#8b1a01",
+                    "on-primary-container": "#86af99",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#681000",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "surface-container": "#efeeea",
+                    "tertiary-container": "#56340e",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f2f0ed",
+                    "surface-variant": "#e4e2de",
+                    "on-tertiary-container": "#cd9d6d",
+                    "outline": "#717973",
+                    "inverse-surface": "#30312e",
+                    "on-tertiary-fixed-variant": "#623f18",
+                    "surface-container-highest": "#e4e2de",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dbdad6",
+                    "tertiary": "#3b1f00",
+                    "surface-bright": "#fbf9f5",
+                    "secondary-container": "#ff6d4d",
+                    "on-primary-fixed": "#002114",
+                    "background": "#fbf9f5",
+                    "secondary": "#ad3217",
+                    "primary": "#012d1d",
+                    "on-surface": "#1b1c1a",
+                    "inverse-primary": "#a5d0b9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "max-width": "1440px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Epilogue"],
+                    "label-caps": ["Space Grotesk"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Epilogue"],
+                    "headline-lg-mobile": ["Epilogue"],
+                    "headline-lg": ["Epilogue"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.perspective-1000 {
+    perspective: 1000px
+    }
+.tilt-card {
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+.tilt-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px -8px rgba(1, 45, 29, 0.1);
+    }
+.texture-bg {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAFfKqjexoHhflMAtdr_6M3Cl1hYIorMMoXug36DYdGxpsEOG6te2md0gXyqQaxlyR4-XitVv2UBZZ6UAyXUcpcCETS6Sboqgze8OW0zztLoVQjvGhbrc9Xag-IlEurO_8LjUS9h38j5K3dmJnr-fbL2pWpckuoDTmqIClYex4Nbth5nr_-FxPJhoa1vIXQy46NhJiPgrfaKVLPS9YfxfWjwgUlfcfzfJ0TKW3EtedgUzfZQczrYSQwpSdZZKlZhARSxlE2Tp6sEDa6)
+    }
+.embossed-edge {
+    border: 1px solid rgba(193, 200, 194, 0.3);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8), 0 20px 40px -15px rgba(1, 45, 29, 0.08)
+    }</style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed-dim selection:text-on-primary-fixed overflow-x-hidden">
+<!-- ⛺ PRE-BOOKING OFFER STRIP -->
+<div id="offerStrip" style="background: linear-gradient(90deg, #012d1d 0%, #ad3217 50%, #012d1d 100%); background-size: 200% auto; animation: stripScroll 4s linear infinite; position: relative; z-index: 60; overflow: hidden;">
+    <style>@keyframes stripScroll { 0%{background-position:0% center} 100%{background-position:200% center} } @keyframes pulse-glow { 0%,100%{opacity:1} 50%{opacity:0.7} }</style>
+    <div style="max-width:1440px; margin:0 auto; padding:9px 24px; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap;">
+        <span style="font-size:18px; animation: pulse-glow 1.5s ease-in-out infinite;">&#x26FA;</span>
+        <span style="color:#ffffff; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">Pre-Booking Offer:</span>
+        <span style="color:#ffdad2; font-family:'Plus Jakarta Sans',sans-serif; font-size:11px; font-weight:600;">Get <strong style="color:#ffffff;">FREE Camp Entry</strong> on any food pre-order &amp; <strong style="color:#ffffff;">Exclusive Item Discounts!</strong></span>
+        <a href="register.html" style="background:#ffffff; color:#012d1d; font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:4px 12px; border-radius:999px; text-decoration:none; white-space:nowrap;">Book Now &rarr;</a>
+        <button onclick="document.getElementById('offerStrip').style.display='none'" style="background:none; border:none; color:rgba(255,255,255,0.5); font-size:16px; cursor:pointer; padding:0 4px; line-height:1; margin-left:8px;" title="Dismiss">&times;</button>
+    </div>
+</div>
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-max-width mx-auto">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary tracking-tight hover:opacity-90">ArtisanCarve</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="menu.html">Menu</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="register.html">Venue</a>
+</div>
+<a href="register.html">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps active:scale-95 transition-transform duration-200 hover:scale-[1.02] hover:text-secondary-fixed transition-all duration-300 ease-out">
+                Register Now
+            </button>
+</a>
+</nav>
+</header>
+<main class="pt-24 texture-bg min-h-screen">
+<!-- Hero Section -->
+<section class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-20 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-6">
+<span class="inline-block px-4 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full font-label-caps text-label-caps">FEATURED TEAM</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary">Our Team: <br/><span class="text-secondary">Culinary Sculptors</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Meet the visionaries who transform everyday ingredients into breathtaking edible art. From intricate vegetable carvings to gourmet presentations, our team redefines the boundaries of gastronomy.</p>
+<div class="flex gap-4">
+<a href="menu.html" class="inline-block">
+<button class="flex items-center gap-2 bg-primary text-on-primary px-8 py-4 rounded-xl font-headline-md text-body-md hover:bg-secondary transition-colors group">
+                        Explore Menu
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</a>
+</div>
+</div>
+<div class="flex-1 relative perspective-1000">
+<div class="w-full aspect-square rounded-3xl overflow-hidden embossed-edge tilt-card bg-surface-container-high">
+<img alt="Gourmet food carving" class="w-full h-full object-cover" data-alt="A high-end, close-up photograph of a professional chef's hands meticulously carving a rose from a vibrant red watermelon. The lighting is soft and artistic, highlighting the delicate textures of the fruit and the sharp precision of the steel carving knife. The setting is a professional culinary studio with a warm, artisanal cream-colored background and subtle earthy tones that reflect a premium, fine-dining aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxoOosiYLqkjj-fconTwIHDIE4-wsLhLHSN-4USn9tGeHgKnFVIseEOd8dn-FxAaaslsf1kVdUV37exFS21P9KBM8yR7-fJoVJe_Vh-Q7Ygr8OIl1Uk7iRSN3ZoB32gEJsf9_b2aEaCEFsdZmPcVkNx6Wp-A3I27lvBSO-FifoPHp1jHadPbhNaSf7EC789ntJM7HBYgau2uT2uFRgI8_8ZFhzJuQA7-71JEWZ8HyyxfsLmFfQkJcc_P867Wp20PMPH_3LMr3nKiI4"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-tertiary-fixed p-6 rounded-2xl shadow-xl max-w-[200px]">
+<p class="font-label-caps text-label-caps text-on-tertiary-fixed mb-2 italic">"Creativity on a plate, Art that inspires!"</p>
+</div>
+</div>
+</section>
+<!-- Team Bento Grid -->
+<section class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-20">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Artisans</h2>
+<div class="w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Lead Artist -->
+<div class="md:col-span-8 bg-surface-container rounded-3xl p-8 embossed-edge tilt-card group relative overflow-hidden">
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="w-48 h-48 rounded-full overflow-hidden border-4 border-white shadow-lg shrink-0">
+<img alt="D. Ajaykumar" class="w-full h-full object-cover" data-alt="A professional portrait of chef D. Ajaykumar in a modern green chef uniform. He is smiling warmly in a bright, modern kitchen studio with soft ambient lighting. The background features polished wooden surfaces and high-end culinary equipment, conveying a sense of artisanal expertise and professional hospitality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdxYKvryYH_JK8Z-WBd02MyXc5zxfvzdRHF5ccTOVulzMdculo7IoHgQsOUluGuuNpqheopGnyYwdiaU0kT-Vn5_DTu6E_7E62uziInwM0Raml0SCpU0bIo7W7NM7Vvljh0QAlNcbZtubLLS_WDdA9tPhaGsaeJfqWJWfr9CiArweqH_145qPJZxYq8kSRo_UPRo2D8ck_whQo2PofO7KndsewQCEDFZr5YnUiNYs-h4_-TdJUEAlfaGMa9K2ZyB0gPFDvdc07x5ub"/>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">TEAM LEAD</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">D. Ajaykumar</h3>
+<p class="text-on-surface-variant font-body-md italic mb-4">"Maestro of the Micro-Carve"</p>
+<p class="font-body-md text-on-surface-variant">Spearheading the culinary team initiative with over 15 years of experience in classical fruit carving and modern culinary aesthetics.</p>
+</div>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="md:col-span-4 bg-primary-container rounded-3xl p-8 tilt-card text-on-primary group flex flex-col justify-end min-h-[300px]">
+<div class="mb-auto text-secondary-fixed">
+<span class="material-symbols-outlined text-4xl">palette</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg font-bold">K. Dhruva</h3>
+<p class="font-label-caps text-[10px] opacity-70 tracking-widest uppercase">Technique Specialist</p>
+</div>
+</div>
+<!-- Member 3 -->
+<div class="md:col-span-4 bg-tertiary-fixed rounded-3xl p-8 tilt-card text-on-tertiary-fixed group min-h-[300px] flex flex-col">
+<div class="flex-grow">
+<span class="material-symbols-outlined text-4xl mb-4">architecture</span>
+<h3 class="font-headline-md text-body-lg font-bold">Sai Ganesh</h3>
+<p class="font-label-caps text-[10px] opacity-70 tracking-widest uppercase">Structural Designer</p>
+</div>
+<p class="text-sm italic">"Turning geometric dreams into edible realities."</p>
+</div>
+<!-- Member 4 -->
+<div class="md:col-span-4 bg-surface-container-high rounded-3xl p-8 tilt-card embossed-edge flex flex-col items-center justify-center text-center">
+<div class="w-24 h-24 rounded-full bg-secondary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-white text-4xl">eco</span>
+</div>
+<h3 class="font-headline-md text-body-lg font-bold text-primary">Bhavith</h3>
+<p class="font-label-caps text-[10px] text-on-surface-variant tracking-widest uppercase">Organic Stylist</p>
+</div>
+<!-- Member 5 -->
+<div class="md:col-span-4 bg-secondary rounded-3xl p-8 tilt-card text-on-secondary min-h-[300px] flex flex-col justify-between">
+<h3 class="font-headline-md text-body-lg font-bold">Karthikeya</h3>
+<div>
+<p class="font-label-caps text-[10px] opacity-70 tracking-widest mb-2 uppercase">Detail Orchestrator</p>
+<p class="text-sm">Expert in precision garnish and final touches.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="bg-primary py-24 text-on-primary">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<h2 class="font-headline-lg text-headline-lg">The Carving Process</h2>
+<p class="font-body-lg text-on-primary-container">We believe that every ingredient has a story hidden within. Our process is a meditative journey from raw material to masterpiece.</p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-full border border-primary-fixed flex items-center justify-center shrink-0 font-bold text-primary-fixed">01</div>
+<div>
+<h4 class="font-headline-md text-body-lg font-bold">Concept Sketching</h4>
+<p class="text-on-primary-container opacity-80">Mapping the internal structure and color transitions of the ingredient.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-full border border-primary-fixed flex items-center justify-center shrink-0 font-bold text-primary-fixed">02</div>
+<div>
+<h4 class="font-headline-md text-body-lg font-bold">Precision Excavation</h4>
+<p class="text-on-primary-container opacity-80">Using specialized surgical steel tools to remove negative space.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-full border border-primary-fixed flex items-center justify-center shrink-0 font-bold text-primary-fixed">03</div>
+<div>
+<h4 class="font-headline-md text-body-lg font-bold">Artisanal Garnish</h4>
+<p class="text-on-primary-container opacity-80">Final atmospheric layering with organic textures and highlights.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden">
+<img alt="Process 1" class="w-full h-full object-cover" data-alt="A macro shot of a single specialized carving tool resting against the smooth skin of a green apple. The lighting is dramatic and moody, with high contrast highlighting the sharp edge of the blade and the delicate texture of the fruit. The overall aesthetic is one of focused precision and dark culinary elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOzDQl5lBQwasqiC0Di71s3auI4dhhIE66KyEn2O_S-1KM39Tm2qIrlsXJ609T7_RYTIFYY3WFNzDFi7IB4tgmfzxEBwunbRltiLlfqdnvNnbl1fGJmEdQc3r_kB6LCcHzhaMMpgza1RBbdoMQ4o38iEhovYZGwz0GcQqOnMxngzNRSpc6ffHhbDjBC9MsnQgpPGHEgb1N5Cz0gZHK-h5LFjhvFG21DfJpLcpwmDmLtE7FH8dCp_UtICohCiaj3AD2U_QiAFR4HFib"/>
+</div>
+<div class="aspect-[3/4] rounded-2xl overflow-hidden mt-8">
+<img alt="Process 2" class="w-full h-full object-cover" data-alt="A collection of intricately carved radishes shaped like small lanterns, glowing softly from an internal light source. They are arranged on a dark slate platter, surrounded by a light mist of water vapor. The image captures a sense of mystery and artisanal skill, set against a dark, premium background with forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5-0DASvZ7ZuQrDFuWWcnUA559hpDNYAB3f4Z8JwqvtgHapmuPXghb3ZDCLjNmOs68WujBVHFR2cHTtkUlkM3SoXASO2_Ky8PxrIaIhFYTI1EIwS78UtWXI9pcTIUgkSjsKKGYxGkSUXC2Hbbo_Qtarh0VlveGR0o5MEBjP2dbwyzbexXLlHCMuNY8lDJ_58A3Ze_a9HHCW4UA4pPcCSiGRrlHgM819RfMWgme0fgmiXfoXY-2dPxAad0JYcBn8S-nb9DHmyTmT2st"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact & Interaction -->
+<section class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-20 border-t border-outline-variant/30">
+<div class="bg-surface-container-low rounded-[2rem] p-8 md:p-16 flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Questions? Let's Talk Shop.</h2>
+<p class="text-on-surface-variant font-body-lg mb-8">Have a specific inquiry about our team or the upcoming carving event?</p>
+<div class="flex flex-col md:flex-row gap-6">
+<a class="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition-shadow" href="tel:+917416496137">
+<span class="material-symbols-outlined p-3 bg-primary-fixed text-primary rounded-xl">call</span>
+<div>
+<p class="font-label-caps text-[10px] text-on-surface-variant">CALL US</p>
+<p class="font-bold text-primary">+91 74164 96137</p>
+</div>
+</a>
+<a class="flex items-center gap-4 bg-[#25D366] text-white p-4 rounded-2xl hover:scale-[1.02] transition-transform" href="https://wa.me/917416496137">
+<span class="material-symbols-outlined p-3 bg-white/20 rounded-xl">forum</span>
+<div>
+<p class="font-label-caps text-[10px] opacity-80 uppercase">WhatsApp</p>
+<p class="font-bold">Chat with the Team</p>
+</div>
+</a>
+</div>
+</div>
+<div class="w-full md:w-[400px] bg-white p-8 rounded-3xl shadow-2xl embossed-edge">
+<form class="space-y-4" onsubmit="event.preventDefault(); alert('Inquiry sent successfully!'); this.reset();">
+<div>
+<label class="font-label-caps text-[10px] mb-2 block">NAME</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary shadow-inner" placeholder="Your Name" type="text" required/>
+</div>
+<div>
+<label class="font-label-caps text-[10px] mb-2 block">MESSAGE</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary shadow-inner" placeholder="Tell us what's on your mind..." rows="3" required></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold hover:bg-secondary transition-colors" type="submit">Send Inquiry</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-primary border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-max-width mx-auto">
+<div class="space-y-4">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-on-primary-container">ArtisanCarve</a>
+<p class="font-body-md text-on-primary-container/80 max-w-xs">Where imagination takes shape and food becomes art. Join us in celebrating culinary precision.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-primary-container/60 hover:text-secondary-fixed cursor-pointer">public</span>
+<span class="material-symbols-outlined text-on-primary-container/60 hover:text-secondary-fixed cursor-pointer">thumb_up</span>
+<span class="material-symbols-outlined text-on-primary-container/60 hover:text-secondary-fixed cursor-pointer">smart_display</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-3">
+<h5 class="text-secondary-fixed font-bold font-label-caps text-label-caps">QUICK LINKS</h5>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors text-sm" href="#">Terms of Service</a>
+<a class="text-secondary hover:text-primary transition-all font-bold text-sm flex items-center gap-1" href="admin.html"><span class="material-symbols-outlined text-[14px]">admin_panel_settings</span> Admin Panel</a>
+</div>
+<div class="flex flex-col gap-3">
+<h5 class="text-secondary-fixed font-bold font-label-caps text-label-caps">CONNECT</h5>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors text-sm" href="#">Press Kit</a>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors text-sm" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-6 border-t border-on-primary-container/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-label-caps text-on-primary-container/60 text-[10px]">© 2024 ArtisanCarve Events. Crafted for Gastronomy.</p>
+<div class="flex gap-4 items-center">
+<span class="text-on-primary-container/40 text-[10px] font-label-caps">CARVE IT. CREATE IT. CELEBRATE IT.</span>
+</div>
+</div>
+</footer>
+<script>
+        // Floating animation for small badges
+        const badges = document.querySelectorAll('.bg-tertiary-fixed');
+        badges.forEach((badge, index) => {
+            badge.style.animation = `float ${3 + index}s ease-in-out infinite`;
+        });
+
+        // Keyframe for float
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes float {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body></html>

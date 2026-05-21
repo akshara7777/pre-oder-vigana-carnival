@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register | ArtisanCarve Events</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1b4332",
+                        "tertiary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface": "#fbf9f5",
+                        "surface-container-high": "#eae8e4",
+                        "on-background": "#1b1c1a",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#3f6653",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "on-tertiary-fixed": "#2c1600",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f5f3ef",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#414844",
+                        "on-secondary-fixed": "#3d0600",
+                        "tertiary-fixed-dim": "#f0bd8b",
+                        "outline-variant": "#c1c8c2",
+                        "secondary-fixed": "#ffdad2",
+                        "primary-fixed": "#c1ecd4",
+                        "on-secondary-fixed-variant": "#8b1a01",
+                        "on-primary-container": "#86af99",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#681000",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "surface-container": "#efeeea",
+                        "tertiary-container": "#56340e",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2f0ed",
+                        "surface-variant": "#e4e2de",
+                        "on-tertiary-container": "#cd9d6d",
+                        "outline": "#717973",
+                        "inverse-surface": "#30312e",
+                        "on-tertiary-fixed-variant": "#623f18",
+                        "surface-container-highest": "#e4e2de",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dbdad6",
+                        "tertiary": "#3b1f00",
+                        "surface-bright": "#fbf9f5",
+                        "secondary-container": "#ff6d4d",
+                        "on-primary-fixed": "#002114",
+                        "background": "#fbf9f5",
+                        "secondary": "#ad3217",
+                        "primary": "#012d1d",
+                        "on-surface": "#1b1c1a",
+                        "inverse-primary": "#a5d0b9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "max-width": "1440px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Epilogue"],
+                        "label-caps": ["Space Grotesk"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Epilogue"],
+                        "headline-lg-mobile": ["Epilogue"],
+                        "headline-lg": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.textured-bg {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAjQD-nGrVNln_s-csmYrSrYsw44jrGw5L2jv32KUJmzOL2w_GdrXted_4GzwtIp8Uz_7XOU7BXLZifPMaiYgQUy5mSgnWdKsOlZSNn827VLWCCESYbxLQb2qNAuW9dMhsQI6CEvZ8TC1NyZ7AtoeaG_CP0wYPGwFPv5C6rlxOpHRUfElVxwSKVecadkeU9lheZCIuCsg6611Rt-sECT6Zh5fMRUInaGOv0z1G5Ak_caVcMtFmYFpaX1jYrwEwUS7KPraBQ2jzC8IMt)
+    }
+.form-inset {
+    box-shadow: inset 2px 2px 5px rgba(1, 45, 29, 0.05), inset -2px -2px 5px rgba(255, 255, 255, 0.8)
+    }
+.tilt-card {
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+.tilt-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px -8px rgba(1, 45, 29, 0.1);
+    }
+.stamp-rotate {
+    transform: rotate(-2deg)
+    }
+.floating-label-container input:focus ~ label, .floating-label-container input:not(:placeholder-shown) ~ label {
+    transform: translatey(-24px) scale(0.85);
+    color: #ad3217
+    }</style>
+</head>
+<body class="bg-surface textured-bg text-on-surface font-body-md selection:bg-secondary-fixed">
+<!-- ⛺ PRE-BOOKING OFFER STRIP -->
+<div id="offerStrip" style="background: linear-gradient(90deg, #012d1d 0%, #ad3217 50%, #012d1d 100%); background-size: 200% auto; animation: stripScroll 4s linear infinite; position: relative; z-index: 60; overflow: hidden;">
+    <style>@keyframes stripScroll { 0%{background-position:0% center} 100%{background-position:200% center} } @keyframes pulse-glow { 0%,100%{opacity:1} 50%{opacity:0.7} } @keyframes campFloat { 0%,100%{transform:translateY(0) scale(1);} 50%{transform:translateY(-12px) scale(1.08);} } @keyframes confettiFall { 0%{transform:translateY(-20px) rotate(0deg); opacity:1;} 100%{transform:translateY(350px) rotate(720deg); opacity:0;} }</style>
+    <div style="max-width:1440px; margin:0 auto; padding:9px 24px; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap;">
+        <span style="font-size:18px; animation: pulse-glow 1.5s ease-in-out infinite;">&#x26FA;</span>
+        <span style="color:#ffffff; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">Pre-Booking Offer:</span>
+        <span style="color:#ffdad2; font-family:'Plus Jakarta Sans',sans-serif; font-size:11px; font-weight:600;">Get <strong style="color:#ffffff;">FREE Camp Entry</strong> on any food pre-order &amp; <strong style="color:#ffffff;">Exclusive Item Discounts!</strong></span>
+        <button onclick="document.getElementById('offerStrip').style.display='none'" style="background:none; border:none; color:rgba(255,255,255,0.5); font-size:16px; cursor:pointer; padding:0 4px; line-height:1; margin-left:8px;" title="Dismiss">&times;</button>
+    </div>
+</div>
+<!-- Top Navigation Bar -->
+<nav class="bg-surface/90 backdrop-blur-md shadow-sm fixed top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-max-width mx-auto">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary tracking-tight hover:opacity-90 font-label-caps text-label-caps">ArtisanCarve</a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant font-medium hover:text-primary transition-colors" href="menu.html">Menu</a>
+<a class="font-label-caps text-label-caps text-secondary font-bold border-b-2 border-secondary pb-1" href="register.html">Venue</a>
+</div>
+<a href="register.html">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:scale-[1.02] hover:bg-secondary transition-all duration-300 active:scale-95">
+                Register Now
+            </button>
+</a>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<!-- Header Section -->
+<header class="mb-16 text-center max-w-3xl mx-auto">
+<div class="inline-flex items-center gap-2 px-4 py-1 bg-secondary-container/10 border border-secondary/20 rounded-full mb-6 stamp-rotate">
+<span class="material-symbols-outlined text-secondary text-sm">stars</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Open to All Students (UG &amp; PG)</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-4">Secure Your Spot</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Join us at the Seminar Hall, Vignan Hills, Mandal, Deshmuki Village, Bhoodan Pochampally, Hyderabad, Telangana 508284 for an unforgettable journey where imagination takes shape and food becomes art.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Registration Form Canvas -->
+<section class="lg:col-span-7">
+<div class="bg-surface-container-low p-8 md:p-12 rounded-xl border border-outline-variant/30 shadow-[0_20px_40px_-15px_rgba(1,45,29,0.08)] tilt-card">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Pre-Order Booking</h2>
+<form class="space-y-8" id="registrationForm">
+<!-- Floating Input: Full Name -->
+<div class="relative floating-label-container">
+<input class="block w-full px-4 py-4 bg-surface border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all form-inset rounded-t-lg" id="fullname" placeholder=" " type="text" required/>
+<label class="absolute left-4 top-4 text-on-surface-variant pointer-events-none transition-all duration-200" for="fullname">Full Name</label>
+</div>
+<!-- Floating Input: Email -->
+<div class="relative floating-label-container">
+<input class="block w-full px-4 py-4 bg-surface border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all form-inset rounded-t-lg" id="email" placeholder=" " type="email" required/>
+<label class="absolute left-4 top-4 text-on-surface-variant pointer-events-none transition-all duration-200" for="email">Email</label>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Floating Input: WhatsApp Number -->
+<div class="relative floating-label-container">
+<input class="block w-full px-4 py-4 bg-surface border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all form-inset rounded-t-lg" id="whatsapp" placeholder=" " type="tel" pattern="[0-9]{10}" title="Please enter your 10-digit WhatsApp number" required/>
+<label class="absolute left-4 top-4 text-on-surface-variant pointer-events-none transition-all duration-200" for="whatsapp">WhatsApp Number</label>
+</div>
+<!-- WhatsApp Info Helper Box -->
+<div class="flex items-center gap-3 p-4 bg-secondary/5 rounded-xl border border-secondary/20 text-secondary">
+<span class="material-symbols-outlined text-secondary text-2xl shrink-0">chat_bubble</span>
+<div class="text-left text-xs">
+<span class="font-bold text-primary block">Instant WhatsApp Delivery</span>
+<span class="text-on-surface-variant">We will pre-format and deliver your booking bill & seat assignment details directly to your WhatsApp.</span>
+</div>
+</div>
+</div>
+<!-- Seating & Pre-Order Section -->
+<div class="space-y-6" id="preorder-section">
+
+    <!-- 🎉 Pre-Booking Offer Banner -->
+    <div class="relative overflow-hidden rounded-xl border-2 border-secondary/60 bg-gradient-to-r from-primary via-primary/90 to-secondary/80 p-5 shadow-lg">
+        <!-- Animated shimmer overlay -->
+        <div class="absolute inset-0 opacity-10" style="background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.15) 10px, rgba(255,255,255,0.15) 20px);"></div>
+        <!-- Decorative glow blobs -->
+        <div class="absolute -top-6 -right-6 w-24 h-24 bg-secondary/30 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-primary-fixed/20 rounded-full blur-xl pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <div class="text-4xl shrink-0 animate-bounce">🎪</div>
+            <div class="flex-1">
+                <div class="flex items-center gap-2 mb-1">
+                    <span class="bg-secondary text-on-secondary text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-widest">🔥 Pre-Booking Exclusive</span>
+                </div>
+                <h3 class="text-on-primary font-bold text-base leading-snug mb-2">
+                    Book Now &amp; Unlock FREE Benefits!
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div class="flex items-start gap-2 bg-white/10 rounded-lg px-3 py-2 backdrop-blur-sm border border-white/20">
+                        <span class="text-lg shrink-0">⛺</span>
+                        <div>
+                            <p class="text-on-primary font-bold text-[11px] leading-tight">FREE Camp Entry</p>
+                            <p class="text-on-primary/70 text-[10px] leading-tight">Complimentary camp access on any pre-order</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2 bg-white/10 rounded-lg px-3 py-2 backdrop-blur-sm border border-white/20">
+                        <span class="text-lg shrink-0">🏷️</span>
+                        <div>
+                            <p class="text-on-primary font-bold text-[11px] leading-tight">Exclusive Discounts</p>
+                            <p class="text-on-primary/70 text-[10px] leading-tight">Special deals on food &amp; combo items</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <label class="block font-label-caps text-label-caps text-on-surface-variant mb-3">Pre-order Food & Drinks (Optional)</label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4" id="preOrderGrid">
+            <!-- Item 1: Cocktails -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHK0LA6jKv5wnKggYK8IK7huD735QekwnXUD99wyjE-WQbr3eOSdiqhRwgtBKSLmCuLnvzm1XPjlHOZZtxCCRqqa5Jyy1oFDunRg6OZEuET003H-GfZlJSJ-4t3QVTkED6E7XeAnhs4OnCl1oCtwnUrdwyYpC0WaO2DVgXT1rVLKLljT2VRG34a-poyhHwd-JltlzHnfVhuIH0F1wAjf30Of1hDvsjtMihKWi-zqunPt2tJVRfIhEX6ObAZrNXk5vfJUBKV4Zhhyst" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="Cocktails"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">Cocktails</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Craft Mixology</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">Glass (₹80)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('cocktails')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-cocktails">0</span>
+                            <button type="button" onclick="incrementItem('cocktails')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center opacity-40 px-3 py-1.5 rounded-lg border border-dashed border-outline-variant/30 select-none">
+                        <span class="text-[10px] text-on-surface-variant italic">No other sizes</span>
+                        <span class="text-[10px]">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2: Barbeques -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDq9NSOnGEt32lLqbNZLCb3f-bvr1z2ftY-fdPzg08XHKyqzGLmBGr2UewNmDaRgK1-e5CAiAA5hPFhds4GhBHec0XRmHDOCqdFagSUnZczvLRG9Y98P9OfW5i7VKLpd-bKycKOk0f_Wei74_eBWlxG3qJYHF-Jm97ueLQF2WImUsVsx9OPDD0xTSfdKpPRMEy-hjgPGHSuarnPfczZVU2PTrJy_EkhENd4rkHShjFdMG_olKF4owzpiMeSKy5RyFYrG47kjz-GxLm" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="Barbeques"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">Barbeques</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Smoky &amp; Tender</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">100 Grms (₹79)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('barbeques_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-barbeques_100">0</span>
+                            <button type="button" onclick="incrementItem('barbeques_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">200 Grms (₹179)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('barbeques_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-barbeques_200">0</span>
+                            <button type="button" onclick="incrementItem('barbeques_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3: Chicken Fry -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKKbWZUOHZe2sLEAfTNjLVU8yPu44qktTUqSq8gFw50we90UQOZo3MG1EB2PRgX43vGbX93rJ0ewAsKe9aD7FSj8AXmA53fAfZOGMBHWXQlma3plTxKr25DFpzW77_PNCuqSMpkYNt70bcwrtJo_z5HRE7pE0Y-oFJ_UTLEmjuqjSoPhJXddQi-6zftYD6Jn5YQiRN0iJ1sp5UGqhaiCmrE74DfbAlnPyDWRqj84Y5m3kQQ4SShPGUM8No8BCTjEiOBuaPwbA2208D" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="Chicken Fry"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">Chicken Fry</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Golden &amp; Spicy</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">100 Grms (₹79)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('chicken_fry_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-chicken_fry_100">0</span>
+                            <button type="button" onclick="incrementItem('chicken_fry_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">200 Grms (₹179)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('chicken_fry_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-chicken_fry_200">0</span>
+                            <button type="button" onclick="incrementItem('chicken_fry_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4: Chapathi -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwpy1VZlwgU-9fRronW2i4XOcTQRf8wBhho6NBLI2G_z-XWwT4ntHwf71SYsz129K1QH64uajch5c_Eu1bj0ynlPQMsjo76wRteww5UDNYG9_YhIAdUWrK4aS30dYj7ue1a1SW227R_B64BgL9dd1FkvBFbs5xDzuXcYPFvdrT0fN-qupfVExGr3UocjRAfrvxd_0A5IDTXRWWBx-zG7SA9Cu8kW0GJANffqQuK9RIpseO9PwaEvWaDL17SrjAbRob0aJmGc240IlV" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="Chapathi"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">Chapathi</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Soft &amp; Wholesome</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">Piece (₹10)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('chapathi')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-chapathi">0</span>
+                            <button type="button" onclick="incrementItem('chapathi')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center opacity-40 px-3 py-1.5 rounded-lg border border-dashed border-outline-variant/30 select-none">
+                        <span class="text-[10px] text-on-surface-variant italic">No other sizes</span>
+                        <span class="text-[10px]">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5: Paneer Special -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBaIkmeq3bdvTFfwL8vGgsU9H3_aVfxaPyxM6tudDtKgnSxoxzPKMmdSqTunDIWTGl1wlDbgor5g4Fag3SlLzITep8FpLtVgSFSs72azYyA1sKkUGLsLbIYMjks_9TjxqjIWbFGQhxNDbs44QEHW0SxX62vIwkjvWZQtJ0Doa2jClrSmgJ0RJrCbC5tfMmSJrp5uafRKLlra7VnzigObBMA8WiiIELXWrmJbmX3uEdAmWQJRUj22daBeju7dc6zsjEt3o1PI7HPmQy" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="Paneer Special"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">Paneer Special</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Creamy &amp; Rich</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">100 Grms (₹79)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('paneer_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-paneer_100">0</span>
+                            <button type="button" onclick="incrementItem('paneer_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">200 Grms (₹179)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('paneer_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-paneer_200">0</span>
+                            <button type="button" onclick="incrementItem('paneer_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6: French Fries -->
+            <div class="bg-surface border border-outline-variant/30 rounded-xl p-4 flex flex-col shadow-sm relative group hover:border-secondary transition-all">
+                <div class="flex items-center gap-3 mb-3">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQO1OS5FuwrYZCO-0Tgjf_NyHzVe5rT_cRParythVCvw54iRhCdw6Npysj8mR3Ljv6AisW5Ebe5RKZb_4plZ0K7_Rb5puQ172ggvb2sgL_iSNkG3sx9PSmn6sFrWnGt0O_-sb4stuQIFVEVqURc8CpP17nsUDV6Ku_LZGlyiHpmn-mbkUc6Q64xH1aXpnYCxd0oYzmmKKyl5PTPz9oXeQ8mdfj0GQBg9fsa7FgoEpOikHvEW15CNW1QQhmWRMyMcNozjqv7hUhWJXz" class="w-12 h-12 object-cover rounded-full shadow-inner border border-outline-variant/20" alt="French Fries"/>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary">French Fries</h4>
+                        <span class="text-[9px] text-on-surface-variant/75 uppercase tracking-wider font-semibold">Truffle &amp; Herb</span>
+                    </div>
+                </div>
+                <div class="space-y-2 mt-auto">
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">100 Grms (₹79)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('french_fries_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-french_fries_100">0</span>
+                            <button type="button" onclick="incrementItem('french_fries_100')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center bg-surface-container/30 px-3 py-1.5 rounded-lg border border-outline-variant/15">
+                        <span class="text-[10px] text-on-surface-variant font-medium">200 Grms (₹179)</span>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="decrementItem('french_fries_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                            <span class="font-bold text-xs text-primary w-3 text-center" id="qty-french_fries_200">0</span>
+                            <button type="button" onclick="incrementItem('french_fries_200')" class="w-5 h-5 bg-surface-container hover:bg-surface-container-high rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Artisanal Combos Section -->
+    <div class="mt-6">
+        <label class="block font-label-caps text-label-caps text-on-surface-variant mb-3">✨ Artisanal Combos — Best Value Bundles</label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+            <!-- Combo 1: Artisan Feast Combo -->
+            <div class="bg-gradient-to-br from-primary/10 to-secondary/5 border-2 border-secondary/30 rounded-xl p-4 flex flex-col shadow-md relative group hover:border-secondary hover:shadow-lg transition-all">
+                <div class="absolute top-2 right-2">
+                    <span class="bg-secondary text-on-secondary text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">POPULAR</span>
+                </div>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-12 h-12 bg-secondary/20 rounded-full flex items-center justify-center text-2xl shrink-0">🔥</div>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary leading-tight">Artisan Feast</h4>
+                        <span class="text-[9px] text-secondary font-bold uppercase tracking-wider">Combo ₹220</span>
+                    </div>
+                </div>
+                <ul class="text-[10px] text-on-surface-variant space-y-1 mb-3 flex-1">
+                    <li class="flex items-center gap-1.5"><span class="text-secondary font-bold">•</span> Barbeque Skewers (100g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-secondary font-bold">•</span> Golden Chicken Fry (100g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-secondary font-bold">•</span> 1 Craft Cocktail</li>
+                </ul>
+                <div class="flex justify-between items-center bg-surface/60 px-3 py-1.5 rounded-lg border border-secondary/20 mt-auto">
+                    <span class="text-[10px] text-on-surface-variant font-medium">1 Combo (₹220)</span>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="decrementItem('combo_feast')" class="w-5 h-5 bg-surface-container hover:bg-secondary/20 rounded-full font-bold flex items-center justify-center text-secondary transition-colors text-xs">-</button>
+                        <span class="font-bold text-xs text-secondary w-3 text-center" id="qty-combo_feast">0</span>
+                        <button type="button" onclick="incrementItem('combo_feast')" class="w-5 h-5 bg-surface-container hover:bg-secondary/20 rounded-full font-bold flex items-center justify-center text-secondary transition-colors text-xs">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combo 2: Veg Delight Combo -->
+            <div class="bg-gradient-to-br from-green-900/10 to-primary/5 border-2 border-primary/30 rounded-xl p-4 flex flex-col shadow-md relative group hover:border-primary hover:shadow-lg transition-all">
+                <div class="absolute top-2 right-2">
+                    <span class="bg-primary text-on-primary text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">VEG</span>
+                </div>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center text-2xl shrink-0">🥗</div>
+                    <div>
+                        <h4 class="font-bold text-sm text-primary leading-tight">Veg Delight</h4>
+                        <span class="text-[9px] text-primary/80 font-bold uppercase tracking-wider">Combo ₹199</span>
+                    </div>
+                </div>
+                <ul class="text-[10px] text-on-surface-variant space-y-1 mb-3 flex-1">
+                    <li class="flex items-center gap-1.5"><span class="text-primary font-bold">•</span> Paneer Special (100g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-primary font-bold">•</span> Truffle Herb Fries (100g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-primary font-bold">•</span> 1 Craft Cocktail</li>
+                </ul>
+                <div class="flex justify-between items-center bg-surface/60 px-3 py-1.5 rounded-lg border border-primary/20 mt-auto">
+                    <span class="text-[10px] text-on-surface-variant font-medium">1 Combo (₹199)</span>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="decrementItem('combo_delight')" class="w-5 h-5 bg-surface-container hover:bg-primary/20 rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">-</button>
+                        <span class="font-bold text-xs text-primary w-3 text-center" id="qty-combo_delight">0</span>
+                        <button type="button" onclick="incrementItem('combo_delight')" class="w-5 h-5 bg-surface-container hover:bg-primary/20 rounded-full font-bold flex items-center justify-center text-primary transition-colors text-xs">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combo 3: Mega Party Combo -->
+            <div class="bg-gradient-to-br from-amber-900/15 to-secondary/10 border-2 border-amber-700/40 rounded-xl p-4 flex flex-col shadow-md relative group hover:border-amber-600 hover:shadow-lg transition-all">
+                <div class="absolute top-2 right-2">
+                    <span class="bg-amber-700 text-white text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">MEGA</span>
+                </div>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-12 h-12 bg-amber-700/20 rounded-full flex items-center justify-center text-2xl shrink-0">🎉</div>
+                    <div>
+                        <h4 class="font-bold text-sm text-amber-800 leading-tight">Mega Party</h4>
+                        <span class="text-[9px] text-amber-700 font-bold uppercase tracking-wider">Combo ₹800</span>
+                    </div>
+                </div>
+                <ul class="text-[10px] text-on-surface-variant space-y-1 mb-3 flex-1">
+                    <li class="flex items-center gap-1.5"><span class="text-amber-700 font-bold">•</span> Barbeques (200g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-amber-700 font-bold">•</span> Chicken Fry (200g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-amber-700 font-bold">•</span> French Fries (200g)</li>
+                    <li class="flex items-center gap-1.5"><span class="text-amber-700 font-bold">•</span> 2 Craft Cocktails</li>
+                </ul>
+                <div class="flex justify-between items-center bg-surface/60 px-3 py-1.5 rounded-lg border border-amber-700/20 mt-auto">
+                    <span class="text-[10px] text-on-surface-variant font-medium">1 Combo (₹800)</span>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="decrementItem('combo_mega')" class="w-5 h-5 bg-surface-container hover:bg-amber-700/20 rounded-full font-bold flex items-center justify-center text-amber-800 transition-colors text-xs">-</button>
+                        <span class="font-bold text-xs text-amber-800 w-3 text-center" id="qty-combo_mega">0</span>
+                        <button type="button" onclick="incrementItem('combo_mega')" class="w-5 h-5 bg-surface-container hover:bg-amber-700/20 rounded-full font-bold flex items-center justify-center text-amber-800 transition-colors text-xs">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Booking Options -->
+    <div class="space-y-4">
+        <div class="flex items-center gap-3 p-4 bg-surface rounded-xl border border-outline-variant/30">
+            <input type="checkbox" id="reserveSeat" class="rounded text-secondary focus:ring-secondary w-5 h-5 border-outline-variant/30" checked/>
+            <label for="reserveSeat" class="font-body-md font-bold text-primary select-none cursor-pointer text-sm">
+                Reserve Seating in the Seminar Hall
+            </label>
+        </div>
+    </div>
+
+    <!-- Total Display -->
+    <div class="flex justify-between items-center bg-surface p-4 rounded-xl border border-outline-variant/30 shadow-inner">
+        <span class="font-label-caps text-label-caps text-on-surface-variant text-xs">PRE-ORDER TOTAL</span>
+        <span class="font-headline-md text-headline-md text-secondary" id="totalDisplay">$0.00</span>
+    </div>
+</div>
+
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-headline-md text-[18px] font-bold shadow-lg hover:bg-secondary hover:shadow-xl transition-all active:scale-95 flex items-center justify-center gap-3" type="submit">
+    <span class="material-symbols-outlined">restaurant_menu</span>
+    Confirm Booking & Pre-order
+</button>
+</form>
+</div>
+</section>
+<!-- Venue & Support Canvas -->
+<aside class="lg:col-span-5 space-y-gutter">
+<!-- Map & Location Card -->
+<div class="bg-surface-container-high rounded-xl overflow-hidden border border-outline-variant/30 shadow-[0_10px_30px_-10px_rgba(1,45,29,0.05)]">
+<div class="h-64 bg-surface-container-highest relative group">
+<img alt="Vignan University Map" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" data-alt="A highly detailed architectural site plan map of Vignan University Campus, rendered in a sophisticated minimalist digital style. The map highlights the Seminar Hall with a prominent elegant marker in terracotta red. The aesthetic uses a creamy parchment background with forest green accents for pathways and landscaping. Soft ambient lighting illuminates the 3D isometric representation of the buildings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNyrDAOVZo6DRacMWXy1cGeAYodEe0fX7iu4ur1BeIQEnj4N8vqAzQlCJZQ6RzbbEb9vBSlIFpzD2TnKt6NfRE4-pj359Gj_QI5mB8JaLkdU1ktwuuK272SaljqGt_6hmI072c9bbSmJtkm9Kvdhbh7j-U_MCp8aH_3RCW5blPzzrRxK3mrR6sU-qxCG0j-vUIFyOOqiVYVdy_uq5C8JtRqK6YgEFA8L75L41saawveHU2Tud8fjL9GsHG9yDWmo7wmONywOTC6_pJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-primary text-on-primary px-3 py-1 rounded-full text-[10px] font-label-caps uppercase tracking-widest">Seminar Hall</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex items-start gap-4 mb-6">
+<div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary" data-weight="fill">location_on</span>
+</div>
+<div>
+<h3 class="font-headline-md text-[24px] text-primary leading-tight">Vignan Hills</h3>
+<p class="text-on-surface-variant font-body-md mt-1">Mandal, Deshmuki Village, Bhoodan Pochampally, Hyderabad, Telangana 508284</p>
+</div>
+</div>
+<a class="flex items-center justify-center gap-2 w-full py-3 border-2 border-primary text-primary font-label-caps rounded-lg hover:bg-primary hover:text-on-primary transition-all" href="https://maps.google.com" target="_blank">
+                            Get Directions <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Event Details & Contact -->
+<div class="bg-primary-container text-on-primary-container p-8 rounded-xl relative overflow-hidden">
+<!-- Decor element -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-secondary/20 rounded-full blur-3xl"></div>
+<h3 class="font-label-caps text-label-caps text-on-primary-container/60 mb-6 uppercase">Event Info &amp; Support</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">calendar_today</span>
+<div>
+<p class="font-label-caps text-[10px] uppercase opacity-60">Date &amp; Time</p>
+<p class="font-body-md font-bold">23rd May 2026, 10:00 AM</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">support_agent</span>
+<div>
+<p class="font-label-caps text-[10px] uppercase opacity-60">Queries Contact</p>
+<p class="font-body-md font-bold">+91 74164 96137</p>
+</div>
+</div>
+<div class="pt-4 border-t border-on-primary-container/10">
+<a class="flex items-center gap-3 bg-[#25D366] text-white p-4 rounded-lg hover:scale-[1.02] transition-transform" href="https://wa.me/917416496137">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M12.031 6.172c-2.32 0-4.591.899-6.241 2.523-1.655 1.626-2.557 3.791-2.537 6.096.002 1.303.3 2.582.87 3.743l-1.077 3.935 4.079-1.053c1.114.604 2.375.922 3.655.923h.005c2.321 0 4.594-.901 6.244-2.527 1.655-1.626 2.559-3.792 2.536-6.1-.001-2.311-.904-4.48-2.56-6.104-1.656-1.623-3.921-2.536-6.237-2.536zm4.726 12.77c-1.312 1.288-3.056 1.997-4.912 1.997h-.004c-1.127-.001-2.234-.282-3.21-.812l-.23-.125-2.392.616.634-2.312-.14-.222c-.588-1.002-.897-2.146-.897-3.327-.017-1.854.712-3.593 2.052-4.908 1.343-1.317 3.125-2.043 5.013-2.043h.003c1.889 0 3.673.731 5.021 2.059 1.348 1.325 2.083 3.087 2.085 4.966.002 1.874-.72 3.633-2.064 4.931zm1.265-2.88c-.066-.113-.242-.178-.507-.311-.264-.132-1.564-.764-1.805-.851-.242-.088-.418-.132-.594.133-.176.265-.682.851-.836 1.027-.154.177-.308.199-.573.067-.264-.132-1.116-.412-2.126-1.302-.787-.696-1.318-1.556-1.472-1.821-.154-.265-.016-.408.117-.541.12-.12.264-.311.396-.465.132-.154.176-.265.264-.442.088-.177.044-.332-.022-.465-.066-.133-.594-1.42-.814-1.951-.214-.518-.431-.448-.594-.456-.153-.008-.33-.009-.506-.009-.176 0-.462.066-.704.331-.242.265-.924.905-.924 2.208 0 1.303.946 2.562 1.078 2.739.132.176 1.862 2.846 4.512 3.986.63.271 1.123.433 1.506.554.633.202 1.209.174 1.664.106.507-.076 1.564-.638 1.784-1.258.22-.619.22-1.149.154-1.258z"></path></svg>
+<span class="font-label-caps text-label-caps">Chat with us on WhatsApp!</span>
+</a>
+</div>
+</div>
+</div>
+</aside>
+</div>
+
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container text-on-primary-container mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-12 gap-gutter max-w-max-width mx-auto">
+<div class="space-y-4 text-center md:text-left">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-on-primary-container">ArtisanCarve</a>
+<p class="font-body-md text-body-md text-on-primary-container/80">© 2024 ArtisanCarve Events. Crafted for Gastronomy.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Contact Us</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-all font-bold flex items-center gap-1" href="admin.html"><span class="material-symbols-outlined text-[14px]">admin_panel_settings</span> Admin Panel</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-on-primary-container/20 flex items-center justify-center hover:bg-secondary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-on-primary-container/20 flex items-center justify-center hover:bg-secondary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">person</span>
+</a>
+</div>
+</div>
+<div class="bg-primary py-4 text-center border-t border-outline-variant/10">
+<div class="flex items-center justify-center gap-6 font-label-caps text-[10px] tracking-widest text-on-primary-container/40 italic">
+<span>Carve it.</span>
+<span class="w-1 h-1 bg-secondary rounded-full"></span>
+<span>Create it.</span>
+<span class="w-1 h-1 bg-secondary rounded-full"></span>
+<span>Celebrate it!</span>
+</div>
+</div>
+</footer>
+<!-- ⛺ FREE CAMP Celebration Popup -->
+<div id="campPopup" class="fixed inset-0 z-[200] hidden items-center justify-center p-4" style="background:rgba(1,45,29,0.88); backdrop-filter:blur(10px);">
+    <div id="confettiContainer" style="position:absolute; inset:0; pointer-events:none; overflow:hidden;"></div>
+    <div style="background:linear-gradient(135deg,#012d1d 0%,#1b4332 60%,#2d4a3e 100%); border:2px solid rgba(173,50,23,0.6); border-radius:24px; max-width:420px; width:100%; padding:40px 32px; text-align:center; position:relative; overflow:hidden; box-shadow:0 25px 60px rgba(0,0,0,0.6);">
+        <div style="position:absolute; inset:0; background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,0.025) 15px,rgba(255,255,255,0.025) 30px); pointer-events:none;"></div>
+        <div style="position:absolute; top:-40px; right:-40px; width:130px; height:130px; background:rgba(173,50,23,0.35); border-radius:50%; filter:blur(45px);"></div>
+        <div style="position:absolute; bottom:-30px; left:-30px; width:90px; height:90px; background:rgba(1,45,29,0.9); border-radius:50%; filter:blur(30px);"></div>
+        <div style="font-size:76px; display:block; animation:campFloat 2s ease-in-out infinite; margin-bottom:16px; position:relative; line-height:1;">&#x26FA;</div>
+        <div style="display:inline-block; background:#ad3217; color:#fff; font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; padding:5px 16px; border-radius:999px; margin-bottom:18px;">&#127881; Pre-Booking Exclusive Reward</div>
+        <h2 style="color:#ffffff; font-family:'Epilogue',sans-serif; font-size:30px; font-weight:800; line-height:1.2; margin:0 0 14px; position:relative;">
+            Booking Confirmed! <br><span style="color:#ffdad2;">You've Got FREE Camp!</span>
+        </h2>
+        <p style="color:rgba(255,218,210,0.85); font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; line-height:1.65; margin:0 0 8px; position:relative;">
+            As a pre-booking guest, you get <strong style="color:#fff;">complimentary camp access</strong> at the event venue.
+        </p>
+        <p style="color:rgba(255,255,255,0.45); font-family:'Plus Jakarta Sans',sans-serif; font-size:12px; margin:0 0 28px; position:relative;">
+            Show your ticket at the camp entrance to claim this benefit.
+        </p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:28px; position:relative;">
+            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:14px 8px;">
+                <div style="font-size:26px; margin-bottom:6px;">&#x26FA;</div>
+                <p style="color:#fff; font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; margin:0;">Free Camp Entry</p>
+                <p style="color:rgba(255,255,255,0.45); font-family:'Plus Jakarta Sans',sans-serif; font-size:10px; margin:5px 0 0;">On any pre-order</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:14px 8px;">
+                <div style="font-size:26px; margin-bottom:6px;">&#127991;</div>
+                <p style="color:#fff; font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; margin:0;">Exclusive Discounts</p>
+                <p style="color:rgba(255,255,255,0.45); font-family:'Plus Jakarta Sans',sans-serif; font-size:10px; margin:5px 0 0;">Special item deals</p>
+            </div>
+        </div>
+        <button onclick="closeCampPopup()" style="width:100%; background:linear-gradient(135deg,#ad3217,#c94020); color:#fff; font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:15px 24px; border-radius:12px; border:none; cursor:pointer; box-shadow:0 4px 24px rgba(173,50,23,0.45); position:relative;">
+            &#127881;&nbsp; Awesome, Thanks! Let's Go!
+        </button>
+    </div>
+</div>
+
+<!-- Ticket Receipt Modal -->
+<div id="receiptModal" class="fixed inset-0 z-[100] hidden overflow-y-auto flex items-center justify-center p-4 bg-primary/75 backdrop-blur-md transition-all duration-300">
+    <div class="bg-surface max-w-md w-full rounded-2xl shadow-2xl border border-outline-variant/30 relative flex flex-col paper-texture scale-95 opacity-0 transition-all duration-300 transform" id="modalCard">
+        <!-- Top Half: Ticket Info -->
+        <div class="p-6 text-center border-b-2 border-dashed border-outline-variant/40 relative">
+            <!-- Left Ticket Notch -->
+            <div class="absolute -bottom-3 -left-3 w-6 h-6 bg-primary/75 rounded-full border border-transparent shadow-[inset_-3px_0_3px_rgba(0,0,0,0.15)] z-10"></div>
+            <!-- Right Ticket Notch -->
+            <div class="absolute -bottom-3 -right-3 w-6 h-6 bg-primary/75 rounded-full border border-transparent shadow-[inset_3px_0_3px_rgba(0,0,0,0.15)] z-10"></div>
+            
+            <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center mx-auto mb-3">
+                <span class="material-symbols-outlined text-2xl font-bold">local_activity</span>
+            </div>
+            
+            <h3 class="font-headline-md text-body-lg font-bold text-primary tracking-tight">ArtisanCarve Event Ticket</h3>
+            <p class="text-[10px] font-label-caps text-secondary tracking-widest mt-1">SEMINAR HALL, VIGNAN HILLS</p>
+            
+            <div class="mt-6 space-y-2 text-left bg-surface-container-low p-4 rounded-xl border border-outline-variant/20">
+                <div class="flex justify-between text-xs">
+                    <span class="text-on-surface-variant font-medium">Order ID:</span>
+                    <span class="font-bold text-primary font-mono" id="ticketOrderId">AC-123456</span>
+                </div>
+                <div class="flex justify-between text-xs">
+                    <span class="text-on-surface-variant font-medium">Student Name:</span>
+                    <span class="font-bold text-primary" id="ticketName">John Doe</span>
+                </div>
+
+                <div class="flex justify-between text-xs">
+                    <span class="text-on-surface-variant font-medium">Date & Time:</span>
+                    <span class="font-bold text-primary">May 23, 2026 at 10:00 AM</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Half: Food Pre-order Details -->
+        <div class="p-6 flex-grow flex flex-col justify-between">
+            <div class="space-y-4">
+                <h4 class="font-label-caps text-[10px] text-on-surface-variant tracking-wider border-b border-outline-variant/20 pb-1 uppercase">PRE-ORDER & SEATING RECEIPT</h4>
+                <div class="space-y-2 max-h-[140px] overflow-y-auto pr-1" id="ticketItemsContainer">
+                    <!-- Dynamic Items list -->
+                </div>
+                
+                <div class="pt-3 border-t border-outline-variant/20 flex justify-between items-center">
+                    <span class="font-label-caps text-xs text-on-surface-variant">Allocated Seat</span>
+                    <span class="font-bold text-secondary text-sm font-mono" id="ticketSeat">S-42</span>
+                </div>
+                
+                <div class="flex justify-between items-center">
+                    <span class="font-label-caps text-xs text-on-surface-variant">Total Paid / Due</span>
+                    <span class="font-headline-md text-body-lg font-bold text-secondary" id="ticketTotal">$0.00</span>
+                </div>
+            </div>
+            
+            <!-- Barcode & Buttons -->
+            <div class="mt-6 pt-4 border-t border-outline-variant/20 text-center">
+                <!-- Styled Custom CSS Barcode -->
+                <div class="flex justify-center items-center gap-[1px] h-8 w-full max-w-[200px] mx-auto bg-white p-1 rounded border border-outline-variant/30 mb-1 overflow-hidden" id="barcodeContainer">
+                    <!-- Generated Barcode Stripes -->
+                </div>
+                <p class="text-[9px] font-mono text-on-surface-variant tracking-[0.2em] mb-4" id="barcodeNumber">AC123456</p>
+                
+                <div class="flex flex-col gap-3">
+                    <div class="flex gap-3">
+                        <button id="downloadTicketBtn" type="button" class="flex-1 bg-primary text-on-primary py-3 rounded-lg font-label-caps text-[10px] tracking-wider font-bold hover:bg-secondary transition-all active:scale-95 flex items-center justify-center gap-1.5">
+                            <span class="material-symbols-outlined text-sm">download</span>
+                            Download Text
+                        </button>
+                        <button id="printTicketBtn" type="button" class="flex-1 bg-secondary text-on-secondary py-3 rounded-lg font-label-caps text-[10px] tracking-wider font-bold hover:bg-primary transition-all active:scale-95 flex items-center justify-center gap-1.5">
+                            <span class="material-symbols-outlined text-sm">print</span>
+                            Print / PDF
+                        </button>
+                    </div>
+                    </div>
+                    <button id="closeTicketBtn" type="button" class="w-full bg-surface-container hover:bg-surface-container-high text-primary py-3 rounded-lg font-label-caps text-[10px] tracking-wider font-bold transition-all active:scale-95 border border-outline-variant/30">
+                        Close Ticket
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // State & Pricing Config (Cocktails = ₹80, Chapathi = ₹10, remaining: 100 Grms = ₹79, 200 Grms = ₹179, Combos)
+    const prices = {
+        cocktails: 80.00,
+        barbeques_100: 79.00,
+        barbeques_200: 179.00,
+        chicken_fry_100: 79.00,
+        chicken_fry_200: 179.00,
+        chapathi: 10.00,
+        paneer_100: 79.00,
+        paneer_200: 179.00,
+        french_fries_100: 79.00,
+        french_fries_200: 179.00,
+        combo_feast: 220.00,
+        combo_delight: 199.00,
+        combo_mega: 800.00
+    };
+    
+    const preorderItems = {
+        cocktails: 0,
+        barbeques_100: 0,
+        barbeques_200: 0,
+        chicken_fry_100: 0,
+        chicken_fry_200: 0,
+        chapathi: 0,
+        paneer_100: 0,
+        paneer_200: 0,
+        french_fries_100: 0,
+        french_fries_200: 0,
+        combo_feast: 0,
+        combo_delight: 0,
+        combo_mega: 0
+    };
+
+    const itemNames = {
+        cocktails: "Cocktails",
+        barbeques_100: "Barbeques (100 Grms)",
+        barbeques_200: "Barbeques (200 Grms)",
+        chicken_fry_100: "Chicken Fry (100 Grms)",
+        chicken_fry_200: "Chicken Fry (200 Grms)",
+        chapathi: "Chapathi",
+        paneer_100: "Paneer Special (100 Grms)",
+        paneer_200: "Paneer Special (200 Grms)",
+        french_fries_100: "French Fries (100 Grms)",
+        french_fries_200: "French Fries (200 Grms)",
+        combo_feast: "Artisan Feast Combo",
+        combo_delight: "Veg Delight Combo",
+        combo_mega: "Mega Party Combo"
+    };
+
+    // Quantity Handlers
+    function incrementItem(id) {
+        if (preorderItems.hasOwnProperty(id)) {
+            preorderItems[id]++;
+            document.getElementById(`qty-${id}`).innerText = preorderItems[id];
+            recalculateTotal();
+        }
+    }
+
+    // Quantity Handlers - decrement
+    function decrementItem(id) {
+        if (preorderItems.hasOwnProperty(id) && preorderItems[id] > 0) {
+            preorderItems[id]--;
+            document.getElementById(`qty-${id}`).innerText = preorderItems[id];
+            recalculateTotal();
+        }
+    }
+
+    function recalculateTotal() {
+        let total = 0;
+        for (const [key, value] of Object.entries(preorderItems)) {
+            total += value * prices[key];
+        }
+        document.getElementById('totalDisplay').innerText = `₹${total.toFixed(2)}`;
+        return total;
+    }
+
+    // Modal Control Elements
+    const receiptModal = document.getElementById('receiptModal');
+    const modalCard = document.getElementById('modalCard');
+    const closeTicketBtn = document.getElementById('closeTicketBtn');
+    const downloadTicketBtn = document.getElementById('downloadTicketBtn');
+    const printTicketBtn = document.getElementById('printTicketBtn');
+    const whatsappTicketBtn = document.getElementById('whatsappTicketBtn');
+    let currentReceiptString = "";
+    let currentWhatsappMessage = "";
+    let currentOrderId = "";
+
+    // Form Submission & Sync
+    document.getElementById('registrationForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const submitBtn = e.target.querySelector('button[type="submit"]');
+        submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-sm">autorenew</span> Processing...';
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+            try {
+                // Retrieve Form Values
+                const name = document.getElementById('fullname').value.trim();
+                const email = document.getElementById('email').value.trim();
+                let whatsappNum = document.getElementById('whatsapp').value.trim();
+                // Store exactly what they typed, stripped of non-digits
+                whatsappNum = whatsappNum.replace(/\D/g, '');
+                const seatingCheckbox = document.getElementById('reserveSeat');
+                
+                // Seat Selection
+                let seat = "General Admission";
+                if (seatingCheckbox && seatingCheckbox.checked) {
+                    seat = "S-" + Math.floor(Math.random() * 100 + 1);
+                }
+
+                // Generate Order Details
+                const orderNum = Math.floor(100000 + Math.random() * 900000);
+                currentOrderId = `AC-${orderNum}`;
+                const totalCost = recalculateTotal();
+
+                // Structure Data
+                const booking = {
+                    orderId: currentOrderId,
+                    name: name,
+                    email: email,
+                    whatsapp: whatsappNum,
+                    seat: seat,
+                    items: { ...preorderItems },
+                    total: totalCost,
+                    date: new Date().toISOString(),
+                    status: "Pending"
+                };
+
+                // Save to localStorage Array with highly robust error-handling and fallback
+                let bookings = [];
+                try {
+                    const stored = localStorage.getItem('bookings');
+                    bookings = stored ? JSON.parse(stored) : [];
+                    if (!Array.isArray(bookings)) {
+                        bookings = [];
+                    }
+                } catch (storageErr) {
+                    console.warn("Corrupt or missing bookings database in localStorage. Resetting to empty array.", storageErr);
+                    bookings = [];
+                }
+                
+                bookings.unshift(booking);
+                
+                try {
+                    localStorage.setItem('bookings', JSON.stringify(bookings));
+                } catch (saveErr) {
+                    console.error("Failed to save booking to localStorage:", saveErr);
+                }
+
+                // Populate Ticket Modal
+                document.getElementById('ticketOrderId').innerText = currentOrderId;
+                document.getElementById('ticketName').innerText = name;
+                document.getElementById('ticketSeat').innerText = seat;
+                document.getElementById('ticketTotal').innerText = `₹${totalCost.toFixed(2)}`;
+
+                // Populate Items Container inside Modal
+                const itemsContainer = document.getElementById('ticketItemsContainer');
+                itemsContainer.innerHTML = '';
+                
+                let hasItems = false;
+                let receiptItemsText = "";
+                let whatsappItemsText = "";
+                for (const [key, qty] of Object.entries(preorderItems)) {
+                    if (qty > 0) {
+                        hasItems = true;
+                        const itemCost = qty * prices[key];
+                        receiptItemsText += `  - ${itemNames[key]} x ${qty}: ₹${itemCost.toFixed(2)}\n`;
+                        whatsappItemsText += `• *${itemNames[key]}* x${qty}: ₹${itemCost.toFixed(2)}\n`;
+                        
+                        const row = document.createElement('div');
+                        row.className = 'flex justify-between items-center text-xs';
+                        row.innerHTML = `
+                            <span class="text-on-surface-variant font-medium">${itemNames[key]} <span class="text-secondary font-bold font-mono">x${qty}</span></span>
+                            <span class="font-bold text-primary font-mono">₹${itemCost.toFixed(2)}</span>
+                        `;
+                        itemsContainer.appendChild(row);
+                    }
+                }
+
+                if (!hasItems) {
+                    receiptItemsText += "  - No pre-ordered items.\n";
+                    whatsappItemsText = "_No pre-ordered items._\n";
+                    const row = document.createElement('div');
+                    row.className = 'text-xs text-on-surface-variant/60 italic text-center py-2';
+                    row.innerText = 'No pre-ordered food items.';
+                    itemsContainer.appendChild(row);
+                }
+
+                // Create Barcode Stripes
+                const barcodeContainer = document.getElementById('barcodeContainer');
+                barcodeContainer.innerHTML = '';
+                for (let i = 0; i < 40; i++) {
+                    const stripe = document.createElement('div');
+                    const stripeWidth = Math.floor(Math.random() * 3 + 1); // 1 to 3px
+                    stripe.className = 'h-full bg-black';
+                    stripe.style.width = `${stripeWidth}px`;
+                    barcodeContainer.appendChild(stripe);
+                }
+                document.getElementById('barcodeNumber').innerText = currentOrderId.replace('-', '');
+
+                // Build Receipt String for Download
+                currentReceiptString = `=========================================\n` +
+                                       `          ARTISANCARVE EVENT TICKET      \n` +
+                                       `=========================================\n` +
+                                       `  Order ID:       ${currentOrderId}\n` +
+                                       `  Date & Time:    May 23, 2026, 10:00 AM\n` +
+                                       `  Location:       8PV8+279 Vignan Hills, Mandal,\n` +
+                                       `                  Deshmuki Village, Bhoodan Pochampally,\n` +
+                                       `                  Hyderabad, Telangana 508284\n` +
+                                       `-----------------------------------------\n` +
+                                       `  GUEST DETAILS:\n` +
+                                       `  Name:           ${name}\n` +
+                                       `  Email:          ${email}\n` +
+                                       `  WhatsApp No:    ${whatsappNum}\n` +
+                                       `-----------------------------------------\n` +
+                                       `  PRE-ORDER & SEATING DETAILS:\n` +
+                                       `  Seat Number:    ${seat}\n\n` +
+                                       `  Items Pre-ordered:\n` +
+                                       `${receiptItemsText}\n` +
+                                       `  Total Paid/Due: ₹${totalCost.toFixed(2)}\n` +
+                                       `=========================================\n` +
+                                       `  Show this ticket at the Seminar Hall\n` +
+                                       `  entrance to claim your seat and food!\n` +
+                                       `=========================================\n`;
+
+                // Build WhatsApp Message
+                currentWhatsappMessage = `*ARTISANCARVE EVENT TICKET & BILL* 🎫\n` +
+                                         `----------------------------------\n` +
+                                         `*Order ID:* ${currentOrderId}\n` +
+                                         `*Date:* May 23, 2026, 10:00 AM\n` +
+                                         `*Location:* 8PV8+279 Vignan Hills, Mandal, Deshmuki Village, Bhoodan Pochampally, Hyderabad, Telangana 508284\n` +
+                                         `----------------------------------\n` +
+                                         `*GUEST DETAILS:*\n` +
+                                         `*Name:* ${name}\n` +
+                                         `*Email:* ${email}\n` +
+                                         `----------------------------------\n` +
+                                         `*PRE-ORDER & SEATING:*\n` +
+                                         `*Seat Number:* ${seat}\n\n` +
+                                         `*Items Pre-ordered:*\n${whatsappItemsText}\n` +
+                                         `*Total Paid/Due:* ₹${totalCost.toFixed(2)}\n` +
+                                         `==================================\n` +
+                                         `_Show this message at the entrance to claim your seat and pre-ordered food!_ 🍽️`;
+
+                // Reset Submits & Animation
+                submitBtn.innerHTML = '<span class="material-symbols-outlined">restaurant_menu</span> Confirm Booking & Pre-order';
+                submitBtn.disabled = false;
+
+                // Trigger Modal Transition Open
+                receiptModal.classList.remove('hidden');
+                receiptModal.classList.add('flex');
+                
+                // Force reflow
+                void receiptModal.offsetWidth;
+
+                modalCard.classList.remove('scale-95', 'opacity-0');
+                modalCard.classList.add('scale-100', 'opacity-100');
+
+                // AUTO-DOWNLOAD RECEIPT after 600ms (safely catched in case of sandboxed environment)
+                setTimeout(() => {
+                    try {
+                        downloadTicketBtn.click();
+                    } catch (clickErr) {
+                        console.warn("Browser sandboxed automatic click on download button. A manual action is available to the user.", clickErr);
+                    }
+                }, 600);
+
+
+                // FREE CAMP POPUP after 2500ms – celebrate the pre-booking perk
+                setTimeout(() => {
+                    showCampPopup();
+                }, 2500);
+            } catch (err) {
+                console.error("Critical error during ticket processing:", err);
+                alert("Sorry, an error occurred while generating your event receipt ticket: " + err.message + "\n\nPlease reload the page and try again.");
+                submitBtn.innerHTML = '<span class="material-symbols-outlined">restaurant_menu</span> Confirm Booking & Pre-order';
+                submitBtn.disabled = false;
+            }
+        }, 1200);
+    });
+
+    // ⛺ FREE CAMP Popup Functions
+    function showCampPopup() {
+        const popup = document.getElementById('campPopup');
+        const container = document.getElementById('confettiContainer');
+        if (!popup) return;
+        popup.classList.remove('hidden');
+        popup.classList.add('flex');
+        // Generate confetti particles
+        container.innerHTML = '';
+        const colors = ['#ad3217','#ffdad2','#a5d0b9','#ffffff','#f0bd8b','#012d1d'];
+        for (let i = 0; i < 60; i++) {
+            const c = document.createElement('div');
+            const size = Math.random() * 10 + 5;
+            c.style.cssText = [
+                `position:absolute`,
+                `left:${Math.random()*100}%`,
+                `top:-20px`,
+                `width:${size}px`,
+                `height:${size}px`,
+                `background:${colors[Math.floor(Math.random()*colors.length)]}`,
+                `border-radius:${Math.random()>0.5?'50%':'2px'}`,
+                `animation:confettiFall ${1.5+Math.random()*2}s ${Math.random()*1.5}s ease-in forwards`,
+                `opacity:0.9`
+            ].join(';');
+            container.appendChild(c);
+        }
+    }
+
+    function closeCampPopup() {
+        const popup = document.getElementById('campPopup');
+        if (!popup) return;
+        popup.style.opacity = '0';
+        popup.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => {
+            popup.classList.remove('flex');
+            popup.classList.add('hidden');
+            popup.style.opacity = '';
+            popup.style.transition = '';
+        }, 300);
+    }
+
+    // Close Modal Handler
+    function closeModal() {
+        modalCard.classList.remove('scale-100', 'opacity-100');
+        modalCard.classList.add('scale-95', 'opacity-0');
+        
+        setTimeout(() => {
+            receiptModal.classList.remove('flex');
+            receiptModal.classList.add('hidden');
+            document.getElementById('registrationForm').reset();
+            
+            // Reset state
+            for (const key of Object.keys(preorderItems)) {
+                preorderItems[key] = 0;
+                document.getElementById(`qty-${key}`).innerText = 0;
+            }
+            recalculateTotal();
+        }, 300);
+    }
+    
+    closeTicketBtn.addEventListener('click', closeModal);
+
+    // Click backdrop to close
+    receiptModal.addEventListener('click', function(e) {
+        if (e.target === receiptModal) {
+            closeModal();
+        }
+    });
+
+    // Download Receipt File
+    downloadTicketBtn.addEventListener('click', function() {
+        const blob = new Blob([currentReceiptString], { type: 'text/plain;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = `ArtisanCarve_Ticket_${currentOrderId}.txt`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    });
+
+    // WhatsApp Ticket Redirection
+    whatsappTicketBtn.addEventListener('click', function() {
+        let whatsappNum = document.getElementById('whatsapp').value.trim();
+        let cleanPhone = whatsappNum.replace(/\D/g, '');
+        if (cleanPhone.length === 10) {
+            cleanPhone = '91' + cleanPhone;
+        }
+        const url = `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encodeURIComponent(currentWhatsappMessage)}`;
+        window.open(url, '_blank');
+    });
+
+    // Print / PDF Receipt Handler
+    printTicketBtn.addEventListener('click', function() {
+        const printWindow = window.open('', '_blank');
+        
+        let printItemsHtml = "";
+        let totalVal = 0;
+        for (const [key, qty] of Object.entries(preorderItems)) {
+            if (qty > 0) {
+                const itemCost = qty * prices[key];
+                totalVal += itemCost;
+                printItemsHtml += `
+                    <tr>
+                        <td style="padding: 10px 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; color: #1b1c1a;">${itemNames[key]} <strong style="color: #ad3217; font-family: monospace;">x${qty}</strong></td>
+                        <td style="padding: 10px 0; font-family: monospace; font-size: 14px; text-align: right; color: #1b1c1a;">₹${itemCost.toFixed(2)}</td>
+                    </tr>
+                `;
+            }
+        }
+        
+        if (!printItemsHtml) {
+            printItemsHtml = `
+                <tr>
+                    <td colspan="2" style="padding: 15px 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; font-style: italic; color: #717973; text-align: center;">No pre-ordered food items.</td>
+                </tr>
+            `;
+        }
+
+        const name = document.getElementById('fullname').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const seat = document.getElementById('ticketSeat').innerText;
+
+        let barcodeStripesHtml = "";
+        for (let i = 0; i < 40; i++) {
+            const stripeWidth = Math.floor(Math.random() * 3 + 1);
+            barcodeStripesHtml += `<div style="width: ${stripeWidth}px; background: #000; height: 100%;"></div>`;
+        }
+
+        printWindow.document.write(`
+            <html>
+            <head>
+                <title>ArtisanCarve Receipt - ${currentOrderId}</title>
+                <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+                <style>
+                    body {
+                        font-family: 'Plus Jakarta Sans', sans-serif;
+                        background: #fbf9f5;
+                        color: #1b1c1a;
+                        margin: 0;
+                        padding: 40px;
+                        -webkit-print-color-adjust: exact;
+                        print-color-adjust: exact;
+                    }
+                    .receipt-container {
+                        max-width: 600px;
+                        margin: 0 auto;
+                        background: #ffffff;
+                        border: 1px solid #e4e2de;
+                        border-radius: 16px;
+                        padding: 40px;
+                        box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+                    }
+                    .header {
+                        text-align: center;
+                        border-bottom: 2px dashed #c1c8c2;
+                        padding-bottom: 30px;
+                        margin-bottom: 30px;
+                        position: relative;
+                    }
+                    .header h1 {
+                        font-family: 'Epilogue', sans-serif;
+                        font-size: 28px;
+                        font-weight: 800;
+                        color: #012d1d;
+                        margin: 0 0 5px 0;
+                        text-transform: uppercase;
+                        letter-spacing: 1px;
+                    }
+                    .header p {
+                        font-family: 'Epilogue', sans-serif;
+                        font-size: 11px;
+                        font-weight: 700;
+                        color: #ad3217;
+                        letter-spacing: 2px;
+                        margin: 0;
+                        text-transform: uppercase;
+                    }
+                    .order-info {
+                        display: flex;
+                        justify-content: space-between;
+                        font-size: 14px;
+                        margin-bottom: 30px;
+                        background: #f5f3ef;
+                        padding: 15px 20px;
+                        border-radius: 10px;
+                    }
+                    .order-info span {
+                        font-family: monospace;
+                        font-weight: bold;
+                        color: #012d1d;
+                    }
+                    .section-title {
+                        font-family: 'Epilogue', sans-serif;
+                        font-size: 11px;
+                        font-weight: 700;
+                        color: #717973;
+                        letter-spacing: 1.5px;
+                        text-transform: uppercase;
+                        border-bottom: 1px solid #eae8e4;
+                        padding-bottom: 6px;
+                        margin-bottom: 15px;
+                    }
+                    .details-table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        margin-bottom: 30px;
+                    }
+                    .details-table td {
+                        padding: 8px 0;
+                        font-size: 14px;
+                    }
+                    .details-table .label {
+                        color: #717973;
+                        font-weight: 500;
+                        width: 40%;
+                    }
+                    .details-table .val {
+                        color: #1b1c1a;
+                        font-weight: 700;
+                        text-align: right;
+                    }
+                    .items-table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        margin-bottom: 30px;
+                    }
+                    .total-row {
+                        border-top: 2px solid #012d1d;
+                        padding-top: 20px;
+                        margin-top: 20px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+                    .total-label {
+                        font-family: 'Epilogue', sans-serif;
+                        font-size: 13px;
+                        font-weight: 700;
+                        color: #717973;
+                        letter-spacing: 1px;
+                        text-transform: uppercase;
+                    }
+                    .total-amount {
+                        font-family: 'Epilogue', sans-serif;
+                        font-size: 24px;
+                        font-weight: 800;
+                        color: #ad3217;
+                    }
+                    .footer {
+                        text-align: center;
+                        margin-top: 40px;
+                        font-size: 12px;
+                        color: #717973;
+                        border-top: 1px solid #eae8e4;
+                        padding-top: 20px;
+                        font-style: italic;
+                    }
+                    .barcode {
+                        height: 40px;
+                        margin: 20px auto 10px auto;
+                        display: flex;
+                        justify-content: center;
+                        gap: 1px;
+                    }
+                    @media print {
+                        body {
+                            background: white;
+                            padding: 0;
+                        }
+                        .receipt-container {
+                            border: none;
+                            box-shadow: none;
+                            padding: 20px;
+                        }
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="receipt-container">
+                    <div class="header">
+                        <h1>ArtisanCarve</h1>
+                        <p>8PV8+279 Vignan Hills, Mandal, Deshmuki Village, Bhoodan Pochampally, Hyderabad, Telangana 508284</p>
+                    </div>
+                    
+                    <div class="order-info">
+                        <div>Order ID: <span>${currentOrderId}</span></div>
+                        <div>Date: <span>May 23, 2026</span></div>
+                    </div>
+                    
+                    <div class="section-title">Guest Details</div>
+                    <table class="details-table">
+                        <tr>
+                            <td class="label">Full Name</td>
+                            <td class="val">${name}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Email</td>
+                            <td class="val">${email}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">WhatsApp Number</td>
+                            <td class="val" style="font-family: monospace;">${whatsapp}</td>
+                        </tr>
+                    </table>
+                    
+                    <div class="section-title">Pre-order & Seating</div>
+                    <table class="items-table">
+                        <thead>
+                            <tr style="border-bottom: 1px solid #eae8e4; text-align: left;">
+                                <th style="padding-bottom: 8px; font-family: 'Epilogue', sans-serif; font-size: 10px; font-weight: 700; color: #717973; letter-spacing: 1px; text-transform: uppercase;">Item Description</th>
+                                <th style="padding-bottom: 8px; font-family: 'Epilogue', sans-serif; font-size: 10px; font-weight: 700; color: #717973; letter-spacing: 1px; text-transform: uppercase; text-align: right;">Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${printItemsHtml}
+                        </tbody>
+                    </table>
+                    
+                    <table class="details-table" style="margin-bottom: 15px;">
+                        <tr>
+                            <td class="label" style="font-family: 'Epilogue', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1px;">Allocated Seat</td>
+                            <td class="val" style="color: #ad3217; font-family: monospace; font-size: 16px;">${seat}</td>
+                        </tr>
+                    </table>
+                    
+                    <div class="total-row">
+                        <div class="total-label">Total Paid / Due</div>
+                        <div class="total-amount">₹${totalVal.toFixed(2)}</div>
+                    </div>
+                    
+                    <div style="text-align: center;">
+                        <div class="barcode">
+                            ${barcodeStripesHtml}
+                        </div>
+                        <div style="font-family: monospace; font-size: 10px; letter-spacing: 2px; color: #717973;">${currentOrderId.replace('-', '')}</div>
+                    </div>
+                    
+                    <div class="footer">
+                        Show this ticket at the Seminar Hall entrance to claim your seat and pre-ordered food.<br>
+                        Thank you for booking with ArtisanCarve!
+                    </div>
+                </div>
+                
+                <script>
+                    window.onload = function() {
+                        setTimeout(() => {
+                            window.print();
+                        }, 500);
+                    };
+                <\/script>
+            </body>
+            </html>
+        `);
+        printWindow.document.close();
+    });
+
+</script>
+</body></html>
+

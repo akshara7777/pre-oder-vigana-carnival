@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArtisanCarve | Food Carving Event</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500&amp;family=Space+Grotesk:wght@700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "primary-container": "#1b4332",
+                "tertiary-fixed": "#ffdcbd",
+                "error": "#ba1a1a",
+                "surface": "#fbf9f5",
+                "surface-container-high": "#eae8e4",
+                "on-background": "#1b1c1a",
+                "on-secondary": "#ffffff",
+                "surface-tint": "#3f6653",
+                "secondary-fixed-dim": "#ffb4a3",
+                "on-tertiary-fixed": "#2c1600",
+                "surface-container-lowest": "#ffffff",
+                "surface-container-low": "#f5f3ef",
+                "on-error-container": "#93000a",
+                "on-surface-variant": "#414844",
+                "on-primary-container": "#86af99",
+                "on-primary-fixed-variant": "#274e3d",
+                "on-error": "#ffffff",
+                "on-secondary-container": "#681000",
+                "primary-fixed-dim": "#a5d0b9",
+                "surface-container": "#efeeea",
+                "tertiary-container": "#56340e",
+                "on-primary": "#ffffff",
+                "inverse-on-surface": "#f2f0ed",
+                "surface-variant": "#e4e2de",
+                "on-tertiary-container": "#cd9d6d",
+                "outline": "#717973",
+                "inverse-surface": "#30312e",
+                "on-tertiary-fixed-variant": "#623f18",
+                "surface-container-highest": "#e4e2de",
+                "on-tertiary": "#ffffff",
+                "error-container": "#ffdad6",
+                "surface-dim": "#dbdad6",
+                "tertiary": "#3b1f00",
+                "surface-bright": "#fbf9f5",
+                "secondary-container": "#ff6d4d",
+                "on-primary-fixed": "#002114",
+                "background": "#fbf9f5",
+                "secondary": "#ad3217",
+                "primary": "#012d1d",
+                "on-surface": "#1b1c1a",
+                "inverse-primary": "#a5d0b9"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "margin-mobile": "16px",
+                "max-width": "1440px",
+                "margin-desktop": "64px",
+                "unit": "8px",
+                "gutter": "24px"
+            },
+            "fontFamily": {
+                "body-lg": ["Plus Jakarta Sans"],
+                "headline-md": ["Epilogue"],
+                "label-caps": ["Space Grotesk"],
+                "body-md": ["Plus Jakarta Sans"],
+                "display-lg": ["Epilogue"],
+                "headline-lg-mobile": ["Epilogue"],
+                "headline-lg": ["Epilogue"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    display: inline-block;
+    vertical-align: middle
+    }
+.text-carved {
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5), -1px -1px 0 rgba(0, 0, 0, 0.1)
+    }
+.hero-float {
+    animation: float 8s ease-in-out infinite
+    }
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+        } 50% {
+        transform: translateY(-6px);
+        }
+    }
+.paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD4YqHG6z2KfYUd_HQK5XAfNNo9wNIYFJ_DbzZAyw0wG4UQvTDNFZCLZQq5hX8sduWh8GRXPzYPeGEfQwZ-O_o3qQE4Snf9naslOsI_2IB4aTW8ae8v0w0pSgTy-yYXHi7XQZGvasuwcv588uJrM1qtXT8sguPq1tMklwzvWQTMGrfNpK5UIZcnYscrxGQtl-kaNqwrJ_sYSXNk23byimWBiLJCjGtXXN8p8QG_EkZn0FGo9Vbj6tUojdsjT48Jv52cqCe2Cye34GsN)
+    }
+.parallax-card {
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+.parallax-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px -8px rgba(1, 45, 29, 0.12);
+    }</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container paper-texture">
+<!-- ⛺ PRE-BOOKING OFFER STRIP -->
+<div id="offerStrip" style="background: linear-gradient(90deg, #012d1d 0%, #ad3217 50%, #012d1d 100%); background-size: 200% auto; animation: stripScroll 4s linear infinite; position: relative; z-index: 60; overflow: hidden;">
+    <style>@keyframes stripScroll { 0%{background-position:0% center} 100%{background-position:200% center} } @keyframes pulse-glow { 0%,100%{opacity:1} 50%{opacity:0.7} }</style>
+    <div style="max-width:1440px; margin:0 auto; padding:9px 24px; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap;">
+        <span style="font-size:18px; animation: pulse-glow 1.5s ease-in-out infinite;">&#x26FA;</span>
+        <span style="color:#ffffff; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">Pre-Booking Offer:</span>
+        <span style="color:#ffdad2; font-family:'Plus Jakarta Sans',sans-serif; font-size:11px; font-weight:600;">Get <strong style="color:#ffffff;">FREE Camp Entry</strong> on any food pre-order &amp; <strong style="color:#ffffff;">Exclusive Item Discounts!</strong></span>
+        <a href="register.html" style="background:#ffffff; color:#012d1d; font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:4px 12px; border-radius:999px; text-decoration:none; white-space:nowrap; transition:all 0.2s;">Book Now &rarr;</a>
+        <button onclick="document.getElementById('offerStrip').style.display='none'" style="background:none; border:none; color:rgba(255,255,255,0.5); font-size:16px; cursor:pointer; padding:0 4px; line-height:1; margin-left:8px;" title="Dismiss">&times;</button>
+    </div>
+</div>
+<!-- TopNavBar -->
+<header class="bg-surface/90 backdrop-blur-md shadow-[0_20px_40px_-15px_rgba(1,45,29,0.08)] fixed w-full top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-max-width mx-auto">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary tracking-tight hover:opacity-90">ArtisanCarve</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="menu.html">Menu</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="register.html">Venue</a>
+</div>
+<a href="register.html">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps font-bold hover:scale-[1.02] hover:bg-secondary transition-all active:scale-95">
+                Register Now
+            </button>
+</a>
+</nav>
+</header>
+<main class="pt-24 overflow-hidden">
+<!-- Bento Grid: Menu & Details -->
+<section class="bg-surface-container-low pt-32 pb-24 px-margin-desktop">
+<div class="max-w-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Fast Food Gallery</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Explore our curated selection of artisanal snacks and cravings, carved with precision and served with passion.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-gutter h-[800px] md:h-[600px]">
+<!-- Large Feature Card -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-3xl parallax-card transition-all duration-500 shadow-sm">
+<img alt="Barbeque Display" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-angle professional food photograph of perfectly charred vegetable and meat skewers on a dark matte plate. The skewers are vibrant with red peppers, onions, and succulent pieces of meat, showing rich grilled textures. The background is a rustic wooden surface with a soft cream-colored overlay to match a premium artisanal brand. The lighting is bright and high-key, creating an appetizing and sophisticated visual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDq9NSOnGEt32lLqbNZLCb3f-bvr1z2ftY-fdPzg08XHKyqzGLmBGr2UewNmDaRgK1-e5CAiAA5hPFhds4GhBHec0XRmHDOCqdFagSUnZczvLRG9Y98P9OfW5i7VKLpd-bKycKOk0f_Wei74_eBWlxG3qJYHF-Jm97ueLQF2WImUsVsx9OPDD0xTSfdKpPRMEy-hjgPGHSuarnPfczZVU2PTrJy_EkhENd4rkHShjFdMG_olKF4owzpiMeSKy5RyFYrG47kjz-GxLm"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-on-primary">
+<span class="bg-secondary px-3 py-1 rounded-full font-label-caps text-[10px] uppercase mb-2 inline-block">Signature</span>
+<h3 class="font-headline-md text-headline-md">Barbeques</h3>
+<p class="font-body-md text-body-md opacity-80">Smoky, succulent, and carved to perfection.</p>
+</div>
+</div>
+<!-- Medium Card -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-3xl parallax-card transition-all duration-500 shadow-sm">
+<img alt="Paneer Special" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A close-up gourmet photograph of golden-fried paneer cubes tossed with vibrant bell peppers in a small cast-iron skillet. The paneer has a crisp exterior and soft interior, glistening with a light glaze. The scene is set on a light cream-textured surface with soft shadows. The overall aesthetic is warm, artisanal, and focused on the sensory textures of the food, following a high-end foodie event theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDem3e358BvQrzwOj3jRAumHJpIS_V2H9dTcWlnkaax460ux5SXUBz1RFHU-UhT1aGbprJTaNW7z5nOKJV_u5VpCYWrYbJJSGHOP7TYwa0Y_R0AOMG2wTHNROA67vjfl6g2UizyZBCRg-xIZC2cnyKDdZXmCDHVlL3XdEMqz7jU68SVm7z3VZ5i9m_nrQiFSCfP7rsOkQhpzvQRoYdKsW1cAJcdEt4X1mpigxYkaRrNxx9Roo95PJDD0qGia4LorKxbfFXqS3cVUyR6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<h3 class="font-headline-md text-[24px]">Paneer Selection</h3>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="relative group overflow-hidden rounded-3xl parallax-card transition-all duration-500 shadow-sm">
+<img alt="French Fries" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-end studio shot of golden, crispy French fries served in a minimalist wire basket. The fries are perfectly uniform and dusted with fine salt and herbs. One fry is dipping into a small ceramic bowl of vibrant red ketchup. The lighting is crisp and modern, casting soft shadows on a cream-colored background. The mood is clean, professional, and sophisticated, emphasizing the simple beauty of the snack." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_L-DBzV2JVLdvGOmWPFydeUQcFzIyQyWrxb5WX1xltufKwPIFEitDYv-HISQ_-61Q-ZYo5tbsEhJtAhgOEba2moS0vywpCN4Agp1PEmvM9T2kTzUQwY9pBEm_E_ZNL727zzxLgpBSpfgPJojzGdTsBn3yvYhGQuPsH3KZO9mCM6qtkGGiFlwPa4SPbpBuLLRf_GyGcoIRiwsdqaV16pUap-ksBilqV2cBGEdiK_KBwIGf5s2gUTPuIYPk1_Etg8zZ_mMVj5tOqV7q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<h4 class="font-label-caps text-label-caps">French Fries</h4>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="relative group overflow-hidden rounded-3xl parallax-card transition-all duration-500 shadow-sm">
+<img alt="Cocktails" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Three elegant and colorful artisanal cocktails arranged in a sophisticated row. One is a deep blue lagoon, one a vibrant green mojito, and one a sunset orange punch. Each glass is condensation-beaded and garnished with fresh fruit. The photography style is editorial and high-contrast, set against a soft cream background with elegant dual shadows to create depth and a premium digital experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZOAVTV1x00oZIRazsmFy2WmqLY1336B9MqoNixK7k2cXllXNiG0i_BPnXww_VCZCWFDXzVaUZkCEA0awdCvTY_LwaXkVVIuXDTBWNLgU109VumHrNTf3wf-aQqnlcFatt2BCvDhLI4kE15RKznvepe6OpTwvwens6Nai9HsrcLKUZ4J1XuLaaXExsNgy3TrEZOpNAl0WEw_K5Gm0D-9DwWH0pfHVD0a8ZTCFevMhVGDb9Mo2uE7PdWTL2VZyZwKiGAdG94RBfdc8b"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<h4 class="font-label-caps text-label-caps">Cocktails</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Venue Details & Team -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-stretch">
+<div class="bg-primary-container p-10 rounded-3xl text-on-primary-container shadow-2xl h-full flex flex-col justify-between">
+  <div class="space-y-8">
+    <h2 class="font-headline-lg text-headline-lg text-on-primary border-b border-on-primary-container/20 pb-4">Venue &amp; Access</h2>
+    <div class="space-y-6">
+      <div class="flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary bg-secondary-fixed p-3 rounded-lg">location_on</span>
+        <div>
+          <h4 class="font-body-lg text-body-lg font-bold text-on-primary">Seminar Hall, Vignan Hills, Deshmuki</h4>
+          <p class="opacity-80">The heart of innovation and culinary arts.</p>
+          <a class="text-secondary-fixed-dim font-bold font-label-caps text-[12px] mt-2 inline-block hover:underline" href="register.html">View on Map &amp; Register</a>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="material-symbols-outlined text-secondary bg-secondary-fixed p-3 rounded-lg">groups</span>
+        <div>
+          <h4 class="font-body-lg text-body-lg font-bold text-on-primary">Open To All Students</h4>
+          <p class="opacity-80">UG &amp; PG students from all colleges are welcome.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mt-8 pt-6 border-t border-on-primary-container/20 flex justify-between items-center text-on-primary">
+    <p class="font-body-md font-bold">Vignan Hills Event</p>
+    <span class="material-symbols-outlined text-secondary-fixed">restaurant_menu</span>
+  </div>
+</div>
+<div class="bg-surface p-12 rounded-3xl shadow-2xl border border-outline-variant/10 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -mr-16 -mt-16"></div>
+<div class="space-y-8 relative z-10">
+<h3 class="font-headline-md text-headline-md text-primary">Inquiries &amp; Contact</h3>
+<div class="space-y-6">
+<div class="group cursor-pointer" onclick="window.location.href='https://wa.me/917416496137'">
+<p class="font-label-caps text-label-caps text-on-surface-variant">WHATSAPP US</p>
+<div class="flex items-center gap-4 mt-2">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">chat</span>
+<p class="font-headline-md text-[24px] text-primary">Chat with us!</p>
+</div>
+</div>
+<div class="group cursor-pointer" onclick="window.location.href='tel:+917416496137'">
+<p class="font-label-caps text-label-caps text-on-surface-variant">CALL FOR QUERIES</p>
+<div class="flex items-center gap-4 mt-2">
+<span class="material-symbols-outlined text-secondary group-hover:scale-110 transition-transform">call</span>
+<p class="font-headline-md text-[28px] text-secondary font-bold tracking-tight">+91 74164 96137</p>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<img alt="Culinary Map" class="w-full h-48 object-cover rounded-2xl grayscale hover:grayscale-0 transition-all duration-700" data-location="8PV8+279 Vignan Hills, Mandal, Deshmuki Village, Bhoodan Pochampally, Hyderabad, Telangana 508284" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRwCvO56CIPGiNBbcRdhPwTadesprQskgvY0O15717Jv574UjE6KZ8dgXiPtpKNDi_-c-Pn8XJibb9gg6NgQU1vTEtlt6bXIUg96pfAWMUsizXtCccEMDXqbKm7qfIHVi6OiO35ENq8CQjYWGc51yuAtWB-H5HTJxMcPTePt2wfRI_5Dj2LldelfGrWhBxLY4q6Lhqe69o76s9d7sNOU5WjqGxV_sJ_MbXwzq3XyVkTNA8VN0KM1O49JNySkHzgNeYmtkh0BCG75xN"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-primary mt-12 border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-12 gap-gutter max-w-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="font-headline-md text-headline-md font-bold text-on-primary-container">ArtisanCarve</div>
+<div class="flex gap-4">
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#"><span class="material-symbols-outlined">camera_alt</span></a>
+<a class="text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#"><span class="material-symbols-outlined">play_circle</span></a>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Press Kit</a>
+<a class="font-label-caps text-label-caps text-on-primary-container/80 hover:text-tertiary-fixed-dim transition-colors" href="#">Contact Us</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-all font-bold flex items-center gap-1" href="admin.html"><span class="material-symbols-outlined text-[14px]">admin_panel_settings</span> Admin Panel</a>
+</div>
+<div class="text-center md:text-right">
+<p class="font-body-md text-body-md text-on-primary-container/80">© 2024 ArtisanCarve Events. Crafted for Gastronomy.</p>
+<p class="font-label-caps text-[10px] text-on-primary-container/50 mt-2">Carve it. Create it. Celebrate it.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple observer for reveal animation
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
