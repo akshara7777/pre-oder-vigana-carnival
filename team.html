@@ -2,7 +2,7 @@
 
 <html class="scroll-smooth" lang="en"><head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ArtisanCarve - Our Team</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
@@ -116,7 +116,40 @@
 .embossed-edge {
     border: 1px solid rgba(193, 200, 194, 0.3);
     box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8), 0 20px 40px -15px rgba(1, 45, 29, 0.08)
-    }</style>
+    }
+/* ── Mobile menu ── */
+#mobileMenu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    background: #fbf9f5;
+    border-top: 1px solid rgba(113,121,115,0.15);
+    padding: 8px 0 16px;
+}
+#mobileMenu.open { display: flex; }
+#mobileMenu a {
+    padding: 14px 20px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #414844;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(113,121,115,0.08);
+    transition: background 0.15s, color 0.15s;
+}
+#mobileMenu a:hover { background: #efeeea; color: #012d1d; }
+#mobileMenu a.cta-link {
+    margin: 12px 20px 0;
+    background: #012d1d;
+    color: #fff;
+    text-align: center;
+    border-radius: 999px;
+    padding: 12px 20px;
+    border: none;
+}
+</style>
 </head>
 <body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed-dim selection:text-on-primary-fixed overflow-x-hidden">
 <!-- ⛺ PRE-BOOKING OFFER STRIP -->
@@ -138,12 +171,25 @@
 <a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="menu.html">Menu</a>
 <a class="text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] font-label-caps text-label-caps" href="register.html">Venue</a>
 </div>
-<a href="register.html">
+<a href="register.html" class="hidden md:block">
 <button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps active:scale-95 transition-transform duration-200 hover:scale-[1.02] hover:text-secondary-fixed transition-all duration-300 ease-out">
                 Register Now
             </button>
 </a>
+<!-- Mobile: hamburger -->
+<button id="hamburgerBtn" class="md:hidden flex flex-col justify-center items-center gap-[5px] p-2" onclick="toggleMobileMenu()" aria-label="Open menu">
+<span id="hb1" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+<span id="hb2" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+<span id="hb3" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+</button>
 </nav>
+<!-- Mobile dropdown menu -->
+<div id="mobileMenu">
+<a href="menu.html">Menu</a>
+<a href="register.html">Venue</a>
+<a href="team.html">Team</a>
+<a href="register.html" class="cta-link">Register Now →</a>
+</div>
 </header>
 <main class="pt-24 texture-bg min-h-screen">
 <!-- Hero Section -->
@@ -359,5 +405,32 @@
             }
         `;
         document.head.appendChild(style);
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const h1 = document.getElementById('hb1');
+            const h2 = document.getElementById('hb2');
+            const h3 = document.getElementById('hb3');
+            const open = menu.classList.toggle('open');
+            if (open) {
+                h1.style.transform = 'translateY(7px) rotate(45deg)';
+                h2.style.opacity = '0';
+                h3.style.transform = 'translateY(-7px) rotate(-45deg)';
+            } else {
+                h1.style.transform = '';
+                h2.style.opacity = '';
+                h3.style.transform = '';
+            }
+        }
+
+        // Close menu on resize to desktop
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 768) {
+                document.getElementById('mobileMenu').classList.remove('open');
+                ['hb1','hb2','hb3'].forEach(id => document.getElementById(id).style.transform = '');
+                document.getElementById('hb2').style.opacity = '';
+            }
+        });
     </script>
 </body></html>

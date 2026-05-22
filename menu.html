@@ -2,7 +2,7 @@
 
 <html class="scroll-smooth" lang="en"><head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ArtisanCarve - Fast Food Menu</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Space+Grotesk:wght@700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -118,7 +118,40 @@
     }
 .stamp-rotate {
     transform: rotate(-2deg)
-    }</style>
+    }
+/* ── Mobile menu ── */
+#mobileMenu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    background: #fbf9f5;
+    border-top: 1px solid rgba(113,121,115,0.15);
+    padding: 8px 0 16px;
+}
+#mobileMenu.open { display: flex; }
+#mobileMenu a {
+    padding: 14px 20px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #414844;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(113,121,115,0.08);
+    transition: background 0.15s, color 0.15s;
+}
+#mobileMenu a:hover { background: #efeeea; color: #012d1d; }
+#mobileMenu a.cta-link {
+    margin: 12px 20px 0;
+    background: #012d1d;
+    color: #fff;
+    text-align: center;
+    border-radius: 999px;
+    padding: 12px 20px;
+    border: none;
+}
+</style>
 </head>
 <body class="paper-texture text-on-surface font-body-md overflow-x-hidden">
 <!-- ⛺ PRE-BOOKING OFFER STRIP -->
@@ -134,18 +167,31 @@
 </div>
 <!-- Top Navigation Bar -->
 <header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-[0_20px_40px_-15px_rgba(1,45,29,0.08)] docked full-width top-0 z-50 fixed w-full">
-<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-max-width mx-auto">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-max-width mx-auto">
 <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight hover:opacity-90">ArtisanCarve</a>
 <div class="hidden md:flex items-center gap-8">
 <a class="text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary pb-1 hover:scale-[1.02] transition-all duration-300 ease-out font-label-caps text-label-caps" href="menu.html">Menu</a>
 <a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-primary transition-colors hover:scale-[1.02] transition-all duration-300 ease-out font-label-caps text-label-caps" href="register.html">Venue</a>
 </div>
-<a href="register.html">
+<a href="register.html" class="hidden md:block">
 <button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps hover:scale-[1.02] hover:bg-secondary transition-all duration-300 ease-out active:scale-95">
                 Register Now
             </button>
 </a>
+<!-- Mobile: hamburger -->
+<button id="hamburgerBtn" class="md:hidden flex flex-col justify-center items-center gap-[5px] p-2" onclick="toggleMobileMenu()" aria-label="Open menu">
+<span id="hb1" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+<span id="hb2" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+<span id="hb3" class="block w-6 h-[2px] bg-primary rounded transition-all duration-300"></span>
+</button>
 </nav>
+<!-- Mobile dropdown menu -->
+<div id="mobileMenu">
+<a href="menu.html">Menu</a>
+<a href="register.html">Venue</a>
+<a href="team.html">Team</a>
+<a href="register.html" class="cta-link">Register Now →</a>
+</div>
 </header>
 <main class="pt-32 pb-24 max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
 <!-- Hero Section / Title -->
@@ -197,7 +243,7 @@
 </div>
 <div class="text-right self-center">
 <div class="font-headline-md text-body-lg font-bold text-secondary">₹79 / ₹179</div>
-<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 200 GRMS</p>
+<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 250 GRMS</p>
 </div>
 </div>
 <div class="h-48 flex items-center justify-center relative">
@@ -221,7 +267,7 @@
 </div>
 <div class="text-right self-center">
 <div class="font-headline-md text-body-lg font-bold text-secondary">₹79 / ₹179</div>
-<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 200 GRMS</p>
+<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 250 GRMS</p>
 </div>
 </div>
 <div class="h-48 flex items-center justify-center">
@@ -268,7 +314,7 @@
 </div>
 <div class="text-right self-center">
 <div class="font-headline-md text-body-lg font-bold text-secondary">₹79 / ₹179</div>
-<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 200 GRMS</p>
+<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 250 GRMS</p>
 </div>
 </div>
 <div class="h-48 flex items-center justify-center">
@@ -292,7 +338,7 @@
 </div>
 <div class="text-right self-center">
 <div class="font-headline-md text-body-lg font-bold text-secondary">₹79 / ₹179</div>
-<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 200 GRMS</p>
+<p class="text-[9px] text-outline font-label-caps tracking-widest mt-1">100 GRMS / 250 GRMS</p>
 </div>
 </div>
 <div class="h-48 flex items-center justify-center">
@@ -426,4 +472,32 @@
 </div>
 </div>
 </footer>
+<script>
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+        const menu = document.getElementById('mobileMenu');
+        const h1 = document.getElementById('hb1');
+        const h2 = document.getElementById('hb2');
+        const h3 = document.getElementById('hb3');
+        const open = menu.classList.toggle('open');
+        if (open) {
+            h1.style.transform = 'translateY(7px) rotate(45deg)';
+            h2.style.opacity = '0';
+            h3.style.transform = 'translateY(-7px) rotate(-45deg)';
+        } else {
+            h1.style.transform = '';
+            h2.style.opacity = '';
+            h3.style.transform = '';
+        }
+    }
+
+    // Close menu on resize to desktop
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 768) {
+            document.getElementById('mobileMenu').classList.remove('open');
+            ['hb1','hb2','hb3'].forEach(id => document.getElementById(id).style.transform = '');
+            document.getElementById('hb2').style.opacity = '';
+        }
+    });
+</script>
 </body></html>
